@@ -1,0 +1,440 @@
+{
+  "meta": {
+    "homeTitle": "SkyCommand | Industrie-Joysticks, CANopen-Kran & ROV-Steuerung",
+    "homeDescription": "IP67 Hall-Effekt-Joysticks mit CANopen und SAE J1939 für Krane, ROV-Konsolen und raue HMI-Panels. Fordern Sie Datenblätter und CAD-Modelle an.",
+    "catalogTitle": "Industrie-Joystick-Katalog | CANopen-Kran- & ROV-Steuerhebel",
+    "catalogDescription": "Entdecken Sie 8 Industrie-Joysticks und HMI-Module: IP67 CANopen/J1939 Kran-Steuerhebel, ROV-Joysticks und ergonomische Armlehnen für OEM-Systeme."
+  },
+  "nav": {
+    "home": "Startseite",
+    "products": "Produkte",
+    "blueOcean": "Kran- & ROV-Serie",
+    "industries": "Branchen",
+    "specs": "Spezifikationen",
+    "rfq": "Angebot anfragen",
+    "language": "Sprache",
+    "quickInquiry": "Schnellanfrage"
+  },
+  "hero": {
+    "badge": "OEM / ODM Industrielle Bediensysteme",
+    "titleTop": "Präzise Steuerung",
+    "titleBottom": "CANopen-, Kran- & ROV-Joysticks",
+    "description": "Kontaktlose Hall-Effekt-Mehrachs-Joysticks, IP67 CANopen- und SAE-J1939-Kransteuerhebel, Unterwasser-ROV-Bediengriffe und robuste HMI-Panels für anspruchsvolle OEM-Maschinen.",
+    "ctaQuote": "Angebot & CAD anfragen",
+    "ctaCatalog": "Alle 8 Modelle ansehen",
+    "scroll": "Scrollen",
+    "heroImageAlt": "Industrielle Krankabinen-Steuerkonsole mit Mehrachs-Hall-Effekt-Joysticks und robustem HMI-Monitor"
+  },
+  "blueOceanSection": {
+    "badge": "Spezialisierte Industrietechnik",
+    "title": "CANopen / SAE J1939 Kran- & Unterwasser-ROV-Serie",
+    "subtitle": "Gezielt entwickelte Mehrachs-Hall-Effekt-Steuerhebel für Brücken- und Mobilkrane, Hydraulikkrane, Offshore-Decksysteme sowie Unterwasser-ROV-Pilotenkonsolen.",
+    "viewAll": "Gesamtkatalog öffnen",
+    "viewSpecs": "Technische Daten ansehen",
+    "blueOceanTag": "Kran / ROV Fokus"
+  },
+  "portfolio": {
+    "title": "Vollständiges Produktprogramm",
+    "subtitle": "Vom kompakten Hall-Effekt-Fingerjoystick über IP67-CANopen-Krangriffe bis zum sonnenlichtlesbaren HMI-Panel — ausgelegt für den industriellen Dauerbetrieb.",
+    "allCategories": "Alle Produkte",
+    "viewDetails": "Datenblatt & CAD prüfen",
+    "categories": {
+      "crane-multi-axis": "Kran-Mehrachs-Joysticks",
+      "subsea-rov": "Unterwasser-ROV-Steuerung",
+      "hall-effect": "Hall-Fingerjoysticks",
+      "industrial": "Schwerlast-Metallgimbal",
+      "can-bus": "CAN-Bus-Steuermodule",
+      "hmi-panel": "Robuste HMI-Panels",
+      "armrest": "Bediener-Armlehnen"
+    }
+  },
+  "industries": {
+    "title": "Branchen & industrielle Steuerkabinen",
+    "subtitle": "Konstruiert für Vibration, Feuchtigkeit, Salznebel und elektromagnetische Störungen in mobilen Arbeitsmaschinen und maritimen Leitständen.",
+    "items": [
+      {
+        "title": "Kran- & Hebetechnik",
+        "desc": "Dual-redundante CANopen- und SAE-J1939-Mehrachs-Joysticks für Mobilkrane, Turmdrehkrane, Hafen-RTG/STS-Krane und Ladekran-Kabinen."
+      },
+      {
+        "title": "Unterwasser-ROV & Marine",
+        "desc": "Frontseitig IP68-abgedichtete Steuerhebel mit 316L-Edelstahlwelle für ROV-Pilotenpulte, Offshore-Wind-Inspektionsschiffe und DP-Brückenkonsolen."
+      },
+      {
+        "title": "Bergbau & Baggertechnik",
+        "desc": "Vergossene Leiterplatten mit proportionalen Daumenrädern und Totmannschalter für Bohrgeräte, Untertagelader und schwere Hydraulikbagger."
+      },
+      {
+        "title": "Land- & Forsttechnik",
+        "desc": "ISOBUS- (ISO 11783) und SAE-J1939-Multifunktionsgriffe für Harvester, Forwarder und Pflanzenschutzspritzen im Bereich von -40 °C bis +85 °C."
+      },
+      {
+        "title": "UAV-Bodenkontrollstationen",
+        "desc": "Spielarme 3-Achs-Hall-Fingerjoysticks mit USB-HID- und CAN-Ausgang für industrielle Drohnen-Bodenstationen und EO/IR-Kameragimbals."
+      },
+      {
+        "title": "Flurförderzeuge & AGV",
+        "desc": "Kompakte Proportional-Joysticks und modulare Armlehnen-Bedieneinheiten für Schwerlaststapler, Reachstacker und fahrerlose Transportsysteme."
+      }
+    ]
+  },
+  "specs": {
+    "title": "Technische Leistungsdaten",
+    "subtitle": "Reproduzierbare elektrische, mechanische und umwelttechnische Kennwerte für die Serienintegration.",
+    "metrics": [
+      { "value": "10 Mio.+", "label": "Mechanische Schaltspiele (Hall-Effekt)" },
+      { "value": "IP67 / IP68", "label": "Schutzarten nach IEC 60529" },
+      { "value": "-40 °C bis +85 °C", "label": "Industrieller Temperaturbereich" },
+      { "value": "12 Bit", "label": "CANopen / SAE J1939 Auflösung" }
+    ],
+    "groups": [
+      {
+        "category": "Feldbus- & Signalausgänge",
+        "items": ["CANopen (CiA 301 / CiA 401)", "SAE J1939 (125 / 250 / 500 kbit/s)", "Dual-redundant 0,5–4,5 V Analog", "USB 2.0 HID / RS-485 Modbus", "Proportionaler PWM-Ventilausgang"]
+      },
+      {
+        "category": "Achs- & Griffkonfigurationen",
+        "items": ["1-Achs-Reibungs- oder Rückstellhebel", "2-Achs-XY-Schwerlast-Metallgimbal", "3-Achs-XYZ-Drehgriff & ROV-Tiefenrad", "Multifunktionsgriff (Daumenräder + Totmann)", "Kundenspezifische Rastungen & Kulissen"]
+      },
+      {
+        "category": "Umweltschutz & Abdichtung",
+        "items": ["IP67 über Einbauplatte (IEC 60529)", "IP68 Marine-Frontrahmen + 316L-Welle", "Vergossene Elektronik & Deutsch-DT-Stecker", "Salznebelbeständige Bauteile nach ISO 9227", "Load-Dump-Schutz nach ISO 16750-2"]
+      },
+      {
+        "category": "Normen & Endprüfung",
+        "items": ["CE- & RoHS-Konformität", "Industrielle EMV nach EN 61000-6-2 / 6-4", "EMV für Arbeitsmaschinen nach ISO 13766", "Schutzartprüfung nach IEC 60529", "100-%-End-of-Line-Linearitätskalibrierung"]
+      }
+    ]
+  },
+  "faq": {
+    "title": "Technischer Auswahlleitfaden",
+    "subtitle": "Zentrale Integrationspunkte für Kranhersteller, ROV-Systemintegratoren und OEM-Konstrukteure.",
+    "items": [
+      {
+        "q": "Wann sollten Sie CANopen (CiA 401) statt SAE J1939 für Kran- oder ROV-Konsolen wählen?",
+        "a": "Wählen Sie SAE J1939 (BJM1/EJM1-Nachrichten mit 250 oder 500 kbit/s) für dieselhydraulische Mobilkrane, Bagger und Nutzfahrzeuge. Wählen Sie CANopen (CiA 301/401 mit frei konfigurierbarem TPDO-Mapping und Heartbeat-Überwachung) für elektrische Hallenkrane, SPS-gesteuerte Winden und Unterwasser-ROV-Steuerpulte. Sowohl SC-J70 als auch SC-J55 unterstützen beide Profile."
+      },
+      {
+        "q": "Warum sind dual-redundante Hall-Effekt-Sensoren in Kranen gegenüber Potentiometern im Vorteil?",
+        "a": "Potentiometer nutzen mechanische Schleifkontakte, die unter Dauer-Vibration und Feuchtigkeit verschleißen. Dual-redundante, berührungslose Hall-Sensoren liefern gegenläufige Signalkennlinien (z. B. 0,5–4,5 V und 4,5–0,5 V), sodass Ihre Steuerung Plausibilität in Echtzeit prüft und über 10 Millionen Zyklen erreicht werden."
+      },
+      {
+        "q": "Welche Abdichtung empfiehlt sich für Unterwasser-ROV-Pilotenkonsolen und Offshore-Decks?",
+        "a": "Für maritime Leitstände und ROV-Container mit Salznebel und Spritzwasser empfehlen wir den SC-ROV90 mit 316L-Edelstahlwelle, EPDM-Faltenbalg, IP68-Frontdichtung und abgedichteten M12-/Rundsteckverbindern zum Schutz vor galvanischer Korrosion."
+      },
+      {
+        "q": "Kann SkyCommand Kulissen, Rückstellkräfte, CAN-Node-IDs und Deutsch-Kabelbäume anpassen?",
+        "a": "Ja. OEM-Serien liefern wir mit individueller Federkraft, Reibungsbremse, angepassten CANopen-EDS- oder J1939-DBC-Dateien, vorkonfektionierten Deutsch-DT- oder AMP-Superseal-Kabelbäumen sowie 3D-STEP-Modellen vor der Musterfertigung."
+      }
+    ]
+  },
+  "whyUs": {
+    "title": "OEM-Entwicklungspartnerschaft",
+    "subtitle": "Direkte technische Begleitung vom 3D-CAD-Modell bis zur CAN-Bus-Firmware-Konfiguration.",
+    "cta": "Mit unseren Ingenieuren sprechen",
+    "items": [
+      {
+        "title": "Kundenspezifische Griffe & Kabelbäume",
+        "desc": "Passen Sie Auslenkwinkel, Federkräfte, Rastkulissen, Tasterbelegungen und Deutsch-/AMP-Stecker exakt an Ihre Kabinenarchitektur an."
+      },
+      {
+        "title": "CANopen-EDS & J1939-DBC inklusive",
+        "desc": "Vorkonfigurierte Node-IDs, Baudraten, Heartbeat-Intervalle und BJM/EJM-Telegramme verkürzen die Inbetriebnahme an Ihrem SPS-Prüfstand."
+      },
+      {
+        "title": "Schnelle Musterfertigung",
+        "desc": "3D-STEP-Daten und Anschlusspläne erhalten Sie direkt zu Projektbeginn, gefolgt von CNC-gefertigten Funktionsmustern in 2–3 Wochen."
+      },
+      {
+        "title": "100-%-Linearitäts- & Dichtheitsprüfung",
+        "desc": "Jeder Joystick durchläuft vor dem Versand eine Nullpunkt-, Kennlinien- und Gehäuseprüfung."
+      },
+      {
+        "title": "Langfristige Plattformverfügbarkeit",
+        "desc": "Konstante Einbauausschnitte, Ersatz-Faltenbälge und mehrjährige Bauteilplanung für industrielle OEM-Maschinenflotten."
+      },
+      {
+        "title": "Direkter Ingenieurkontakt",
+        "desc": "Stimmen Sie Schaltpläne, EMV-Massekonzepte und Musterfreigaben per E-Mail oder WhatsApp direkt mit unserem Technikteam ab."
+      }
+    ]
+  },
+  "rfq": {
+    "title": "Technisches Angebot anfragen",
+    "subtitle": "Nennen Sie uns Achsanzahl, Busprotokoll, Schutzart und Zielmenge. Unser Technikteam antwortet innerhalb von 24 Stunden.",
+    "directLabel": "Direkter technischer Vertrieb",
+    "name": "Vor- und Nachname *",
+    "namePlaceholder": "Dr. Lukas Weber",
+    "company": "Unternehmen *",
+    "companyPlaceholder": "Hanseatische Krantechnik GmbH",
+    "email": "Geschäftliche E-Mail *",
+    "emailPlaceholder": "konstruktion@unternehmen.de",
+    "phone": "Telefon / WhatsApp",
+    "phonePlaceholder": "+1 (786) 408-2951",
+    "country": "Land / Region",
+    "countryPlaceholder": "z. B. Deutschland, Österreich, Schweiz",
+    "application": "Einsatzbereich",
+    "selectApplication": "Einsatzbereich wählen",
+    "appOptions": {
+      "crane": "Kran- & Hebetechnik (CANopen / J1939)",
+      "rov": "Unterwasser-ROV & Marine-Konsole",
+      "mining": "Bergbau & Hydraulikbagger",
+      "agricultural": "Land- & Forsttechnik (ISOBUS)",
+      "uav": "UAV-Bodenkontrollstation",
+      "forklift": "Stapler, Hebebühne & AGV",
+      "other": "Sonstige OEM-Maschine"
+    },
+    "quantity": "Geschätzte Stückzahl",
+    "quantityPlaceholder": "z. B. 50 Stk. Pilotserie / 500 Stk./Jahr",
+    "message": "Technische Anforderungen *",
+    "messagePlaceholder": "Bitte nennen Sie Modellcode (z. B. SC-J70-CAN oder SC-ROV90-3D), Achsanzahl, CANopen/J1939-Baudrate, Schutzart IP67/IP68 oder Steckerwünsche…",
+    "submit": "Anfrage vorbereiten & senden",
+    "privacy": "Ihre technischen Unterlagen werden von unserem OEM-Vertrieb streng vertraulich behandelt.",
+    "successTitle": "Ihre Anfrage ist versandbereit",
+    "successBody": "Vielen Dank. Übermitteln Sie die zusammengefassten Projektdaten direkt per E-Mail oder WhatsApp an unsere Ingenieure.",
+    "sendEmailBtn": "Per E-Mail öffnen (sales@100joystick.com)",
+    "sendWhatsappBtn": "Über WhatsApp senden",
+    "resetBtn": "Weitere Anfrage erstellen"
+  },
+  "popover": {
+    "triggerLabel": "Schnellanfrage",
+    "title": "Direkter OEM-Technikvertrieb",
+    "subtitle": "Erhalten Sie Datenblätter, 3D-STEP-CAD, CANopen-EDS / J1939-DBC-Dateien und Musterpreise innerhalb von 24 Stunden.",
+    "emailLabel": "E-Mail an das Technikteam",
+    "whatsappLabel": "WhatsApp-Ingenieurkontakt",
+    "rfqLink": "Zum vollständigen Anfrageformular",
+    "closeLabel": "Schnellanfrage schließen"
+  },
+  "productDetail": {
+    "backToCatalog": "Zurück zum Produktkatalog",
+    "specTableTitle": "Technische Spezifikationen",
+    "keyFeaturesTitle": "Konstruktionsmerkmale",
+    "applicationsTitle": "Typische Anwendungen",
+    "selectionNotesTitle": "Integrations- & Bestellhinweise",
+    "requestCadBtn": "Datenblatt & STEP-CAD anfragen",
+    "whatsappSpecBtn": "Ingenieur per WhatsApp fragen",
+    "relatedTitle": "Verwandte Bedienmodule",
+    "labels": {
+      "modelCode": "Modellcode",
+      "axes": "Achskonfiguration",
+      "ipRating": "Schutzart",
+      "protocols": "Signal / Feldbus",
+      "supplyVoltage": "Versorgungsspannung",
+      "operatingTemp": "Betriebstemperatur",
+      "cycleLife": "Mechanische Lebensdauer",
+      "connector": "Standard-Steckverbinder",
+      "compliance": "Normen & Prüfungen"
+    }
+  },
+  "footer": {
+    "tagline": "Berührungslose Hall-Effekt-Joysticks, IP67 CANopen/SAE-J1939-Kransteuerhebel, Unterwasser-ROV-Joysticks und robuste HMI-Konsolen für globale OEMs.",
+    "productsHeading": "Produkte",
+    "solutionsHeading": "Branchen",
+    "contactHeading": "Technischer Kontakt & Impressum",
+    "languagesHeading": "Sprachen",
+    "emailLabel": "E-Mail",
+    "whatsappLabel": "WhatsApp",
+    "copyright": "SkyCommand Industrial Control Systems. Alle Rechte vorbehalten.",
+    "legalNote": "B2B OEM/ODM Industriesteuerungen — Anbieterkennzeichnung (§ 5 DDG): SkyCommand Industrial Control Systems, 100joystick.com, Kontakt: sales@100joystick.com"
+  },
+  "products": {
+    "sc-j70-can-crane": {
+      "name": "SC-J70 CANopen / SAE J1939 IP67 3-Achs-Hall-Effekt-Kran-Joystick",
+      "shortName": "SC-J70 CANopen Kran-Joystick",
+      "seoTitle": "SC-J70 IP67 CANopen & SAE J1939 Kran-Joystick | SkyCommand",
+      "seoDescription": "Dual-redundanter 3-Achs-Hall-Effekt-Kran-Joystick mit CANopen CiA 401 und SAE J1939, IP67-Schutz, Deutsch-DT-Stecker und über 10 Mio. Schaltspielen.",
+      "alt": "SC-J70 IP67 Mehrachs-Hall-Effekt-Industrie-Kran-Joystick mit CANopen- und SAE-J1939-Schnittstelle",
+      "summary": "Schwerlast-3-Achs-Hall-Effekt-Kransteuerhebel mit dual-redundanter Sensorik, CANopen CiA 401 / SAE J1939 Feldbus und Schutzart IP67.",
+      "description": "Der SC-J70 wurde gezielt für Turmdrehkrane, hydraulische Mobilkrane und Hafen-Containerkrane entwickelt. Er kombiniert eine hochfeste Metall-Kardanmechanik mit zweikanaligen 12-Bit-Hall-Sensoren. Die vergossene Elektronik und der abgedichtete Deutsch-DT06-6S-Anschluss widerstehen Regen, Staub und Kaltstarts bis -40 °C bei konfigurierbarer Totzone, Totmannschalter und proportionaler Z-Achse.",
+      "features": [
+        "Dual-redundante berührungslose Hall-Effekt-Sensoren auf X/Y/Z mit Echtzeit-Diagnose",
+        "Werkseitig wählbare CANopen- (CiA 301/401) oder SAE-J1939-Schnittstelle (250/500 kbit/s)",
+        "Schutzart IP67 oberhalb der Einbauplatte mit EPDM-Faltenbalg und Deutsch DT06-6S",
+        "Verstärkte Metall-Gimbalmechanik für ≥ 450 N Not-Bruchlast",
+        "Optional mit Totmannschalter und zwei proportionalen Daumenrädern"
+      ],
+      "applications": [
+        "Teleskop- und All-Terrain-Mobilkrankabinen",
+        "Turmdrehkran- und Brückenkran-Steuerstände",
+        "Hafen-RTG- und STS-Containerkran-Konsolen",
+        "Hydraulische Knickarm-Ladekrane"
+      ],
+      "selectionNotes": [
+        "Geben Sie bei der Musterbestellung Ihr Busprofil (CANopen Node-ID oder J1939 Source Address) an.",
+        "Lieferbar mit Federrückstellung, mechanischer Stufenrastung oder Reibungsbremse auf der Y-Achse."
+      ]
+    },
+    "sc-rov90-subsea": {
+      "name": "SC-ROV90 Dual-Redundanter Hall-Effekt Unterwasser-ROV-Joystick",
+      "shortName": "SC-ROV90 Unterwasser-ROV-Joystick",
+      "seoTitle": "SC-ROV90 Unterwasser-ROV Hall-Effekt-Joystick | SkyCommand",
+      "seoDescription": "Maritimer 3-Achs-Hall-ROV-Joystick mit IP68-Frontdichtung, 316L-Edelstahlwelle, Z-Tiefenrad sowie CANopen-, RS-485-Modbus- oder USB-HID-Ausgang.",
+      "alt": "SC-ROV90 wasserdichter 3-Achs-Marine- und Unterwasser-ROV-Steuerjoystick mit 316L-Edelstahlwelle",
+      "summary": "Präziser 3-Achs-Marine- und ROV-Steuerhebel mit 316L-Edelstahlwelle, IP68-Konsolenfrontdichtung und dual-redundantem Hall-Signal.",
+      "description": "Für Unterwasser-ROV-Pilotenkonsolen, Launch-and-Recovery-Systeme (LARS) und Offshore-Schiffsbrücken konzipiert, bietet der SC-ROV90 feinfühlige Surge-, Sway- und Yaw-Steuerung samt proportionalem Z-Tiefen-Daumenrad. Korrosionsbeständiger 316L-Edelstahl und harteloxiertes Marine-Aluminium schützen vor Salznebel, während CANopen, RS-485 Modbus oder USB HID die Anbindung an Topside-Software vereinfachen.",
+      "features": [
+        "3-Achs-Proportionalsteuerung (Surge/Sway/Yaw) plus Z-Tiefen-Hall-Daumenrad",
+        "IP68-Konsolenfrontdichtung mit 316L-Edelstahlwelle und Salznebelschutz",
+        "Zweikanalig überwachte Hall-Sensoren für driftfreie Positioniergenauigkeit",
+        "Schnittstellenwahl: CANopen, RS-485 Modbus RTU, USB HID oder dual 0–5 V Analog",
+        "4 abgedichtete Griff-Taster für Kamera-Neigung, Auto-Heading und Greifer-Sperre"
+      ],
+      "applications": [
+        "Pilotenkonsolen für Work-Class- und Observation-Class-ROVs",
+        "Offshore-Windpark- und Seekabel-Inspektionsschiffe",
+        "LARS-Decksteuerstände auf Versorgungsschiffen",
+        "Dynamische Positionierung (DP) und Azimut-Strahlruder-Pulte"
+      ],
+      "selectionNotes": [
+        "Bitte nennen Sie die Frontplattenstärke (2–8 mm) und die gewünschte M12-/Rundstecker-Ausrichtung.",
+        "Optional mit dimmbarer 24-VDC-Hintergrundbeleuchtung für dunkle Brücken- und ROV-Container."
+      ]
+    },
+    "sc-j55-j1939-armrest": {
+      "name": "SC-J55 Schwerlast-SAE-J1939 Multifunktions-Kran- & Baggergriff",
+      "shortName": "SC-J55 J1939 Multifunktionsgriff",
+      "seoTitle": "SC-J55 SAE J1939 Kran- & Bagger-Multifunktionsgriff | SkyCommand",
+      "seoDescription": "Robuster SAE-J1939- und CANopen-Multifunktionsgriff mit zwei proportionalen Hall-Daumenrädern, vergossener IP67-Elektronik und ISO-16750-2-Schutz.",
+      "alt": "SC-J55 Schwerlast SAE J1939 Multifunktions-Kran- und Bagger-Joystickgriff mit proportionalen Daumenrädern",
+      "summary": "Ergonomischer Schwerlast-J1939-Multifunktionsgriff mit 2 proportionalen Hall-Daumenrädern, 4 IP67-Tastern und vibrationsfester vergossener Elektronik.",
+      "description": "Für stark vibrierende Arbeitsmaschinenkabinen entwickelt, vereint der SC-J55 eine robuste 2-Achs-Hall-Basis mit einem ergonomischen Multifunktionsgriff zur gleichzeitigen Steuerung von Ausleger, Stiel, Tiltrotator und Greifer über eine einzige SAE-J1939- oder CANopen-Leitung. Vergossene Elektronik und ISO-16750-2-Load-Dump-Schutz sichern den Betrieb an 12-V- und 24-V-Bordnetzen.",
+      "features": [
+        "2-Achs-Hall-Basis plus 2 proportionale Hall-Daumenräder für Zusatzhydraulik",
+        "4 IP67-Fronttaster sowie rückseitiger Totmann-Freigabetaster",
+        "Natives SAE J1939 (BJM1/EJM1) und CANopen mit ISO-16750-2-Überspannungsschutz",
+        "Vollständig vergossene Elektronik für Dauervibration (10–500 Hz)",
+        "Links- und Rechtshand-Griffschalen für Doppel-Armlehnenkabinen"
+      ],
+      "applications": [
+        "Schwere Hydraulikbagger und Tiltrotator-Anbaugeräte",
+        "Forst-Harvester, Forwarder und Holzkrane",
+        "Untertage-Bohrwagen und Bergbau-Nutzfahrzeuge",
+        "Teleskopkrane und Autobetonpumpen"
+      ],
+      "selectionNotes": [
+        "Als abgestimmtes Paar links (SC-J55-L) und rechts (SC-J55-R) bestellbar.",
+        "Individuelle Tastenkappenfarben und lasergravierte ISO-Hydrauliksymbole verfügbar."
+      ]
+    },
+    "sc-h20-hall-fingertip": {
+      "name": "SC-H20 Kompakter 2/3-Achs-Hall-Effekt-Fingerjoystick",
+      "shortName": "SC-H20 Hall-Fingerjoystick",
+      "seoTitle": "SC-H20 Kompakter 3-Achs-Hall-Fingerjoystick | SkyCommand",
+      "seoDescription": "Flacher 2/3-Achs-Hall-Effekt-Fingerjoystick mit 0,5–4,5 V, USB HID oder CANopen für UAV-Bodenstationen, PTZ-Kameras und kompakte Steuerpulte.",
+      "alt": "SC-H20 kompakter 3-Achs-Hall-Effekt-Fingerjoystick für Schalttafelbau und UAV-Bodenstationen",
+      "summary": "Kompakter Schalttafel-Fingerjoystick mit 1/2/3 Achsen und präziser Nullpunktrückstellung für UAV-Bodenstationen, PTZ-Steuerungen und Messpulte.",
+      "description": "Der SC-H20 ermöglicht feinfühlige Mikropositionierung bei geringer Einbautiefe. Berührungslose Hall-Sensoren gewährleisten über 10 Millionen Schaltspiele ohne Nullpunktdrift — optional mit 3. Drehachse, Drucktaster und USB-HID- oder CANopen-Schnittstelle.",
+      "features": [
+        "Geringe Einbautiefe für tragbare UAV-Bodenkontrollkoffer",
+        "1-, 2- oder 3-Achs-Ausführung mit geringer Hysterese",
+        "Ausgang wahlweise 0,5–4,5 V Analog, USB 2.0 HID oder CANopen",
+        "Schutzart IP65 serienmäßig, optional IP67-Faltenbalg"
+      ],
+      "applications": [
+        "Industrielle UAV-Bodenstationen und Kameragimbal-Steuerung",
+        "Sicherheits-PTZ-Pulte und Broadcast-Regiekonsolen",
+        "Tragbare Funk-Bauchsender und Prüfstände"
+      ],
+      "selectionNotes": [
+        "Wahlweise mit Konusknopf, Z-Drehknopf oder kurzem Stiftgriff.",
+        "USB-HID-Variante arbeitet treiberfrei unter Windows und Linux."
+      ]
+    },
+    "sc-m60-industrial-heavy": {
+      "name": "SC-M60 Schwerlast 2-Achs-Metallgimbal-Industriejoystick",
+      "shortName": "SC-M60 Schwerlast-Joystick",
+      "seoTitle": "SC-M60 Schwerlast IP67 Metallgimbal-Joystick | SkyCommand",
+      "seoDescription": "Robuster 1/2-Achs-Industriejoystick mit Aluminium-Gimbal, IP67-Schutz, 9–36 VDC und Analog-/PWM-/J1939-Ausgang für Hubarbeitsbühnen.",
+      "alt": "SC-M60 Schwerlast 2-Achs-Industriejoystick mit Metallgimbal für Hubarbeitsbühnen und Kommunalfahrzeuge",
+      "summary": "Hochfester Metallgimbal-Joystick für Scheren- und Teleskoparbeitsbühnen, Kommunalfahrzeuge und wetterexponierte Steuerkörbe.",
+      "description": "Ausgelegt für die Bedienung mit Arbeitshandschuhen bei Regen und Stoßbelastungen vereint der SC-M60 eine gehärtete Stahlwelle und IP67-Abdichtung mit dual-analogen, proportionalen PWM- oder SAE-J1939-Ausgängen.",
+      "features": [
+        "Massives Metallgimbal-Chassis für den Außeneinsatz mit Handschuhen",
+        "9–36 VDC Weitbereichsversorgung mit Verpolungs- und Kurzschlussschutz",
+        "Optional mit Hub-/Fahr-Umschaltwippe und Totmann-Freigabepaddel",
+        "Direkte Einbaukompatibilität zu gängigen Arbeitsbühnen-Steuerkästen"
+      ],
+      "applications": [
+        "Scherenarbeitsbühnen sowie Gelenk- und Teleskopbühnen",
+        "Kommunale Kehrmaschinen, Winterdienst- und Hubsteigerfahrzeuge",
+        "Industrielle Schienen-Transferwagen und Hofschlepper"
+      ],
+      "selectionNotes": [
+        "Mit 1-Achs-Reibungsbremse oder 2-Achs-Federrückstellung lieferbar.",
+        "Deutsch-DT04-6P-Anschlusskabel von 150 mm bis 1500 mm konfigurierbar."
+      ]
+    },
+    "sc-c40-canbus-module": {
+      "name": "SC-C40 Robustes CANopen / J1939 Mehrachs-Steuerkonsolenmodul",
+      "shortName": "SC-C40 CAN-Bus-Steuermodul",
+      "seoTitle": "SC-C40 CANopen & J1939 Mehrachs-Steuermodul | SkyCommand",
+      "seoDescription": "IP67-geschütztes Doppel-Joystick- und 8-Taster-Steuermodul mit CANopen/SAE J1939, Diagnose-LEDs und Einkabel-Kabinenintegration.",
+      "alt": "SC-C40 Industrielle Krankabinen-Meisterschalter- und CAN-Bus-Mehrachs-Joystickkonsole",
+      "summary": "Integrierte Doppel-Joystick- und Schalterkonsole zur Bündelung aller Kabinenbefehle auf einem CANopen-, SAE-J1939- oder ISOBUS-Kabelbaum.",
+      "description": "Das SC-C40 reduziert den Verdrahtungsaufwand durch die Kombination aus zwei kontaktlosen Hall-Joysticks, acht beleuchteten IP67-Schaltern und Statusdiagnose in einem vorgeprüften CAN-Knoten mit doppeltem Deutsch-DT04-12P-Anschluss.",
+      "features": [
+        "Bündelt zwei Hall-Joysticks und 8 abgedichtete Schalter auf einem CAN-Knoten",
+        "IP67-Aluminiumgehäuse mit blendfreier Industrieoberfläche",
+        "LED-Busstatus- und Fehleranzeigen für schnelle Wartung im Feld",
+        "Unterstützt CANopen CiA 401, SAE J1939 und ISO 11783 (ISOBUS)"
+      ],
+      "applications": [
+        "Hallenkran- und Hafenmaschinen-Steuerkabinen",
+        "Mobile Brechanlagen und Landmaschinen-Anbaugeräte",
+        "Kommunale Sonderfahrzeuge und Hydraulikaggregate"
+      ],
+      "selectionNotes": [
+        "Individuelle Frontplattenbeschriftung ab 25 Stück möglich.",
+        "Optional mit softwareseitig zuschaltbarem 120-Ω-CAN-Abschlusswiderstand."
+      ]
+    },
+    "sc-hmi70-sunlight": {
+      "name": "SC-HMI70 7-Zoll Sonnenlichtlesbares Robustes CAN-Bus-HMI-Panel",
+      "shortName": "SC-HMI70 Robustes 7-Zoll HMI",
+      "seoTitle": "SC-HMI70 7-Zoll IP67 Sonnenlichtlesbares CAN-HMI | SkyCommand",
+      "seoDescription": "Optisch gebondetes 7-Zoll-HMI-Display mit 1000 cd/m², zwei CANopen/SAE-J1939-Ports, IP65/IP67-Front und Handschuh-Touch plus Tasten.",
+      "alt": "SC-HMI70 7-Zoll sonnenlichtlesbares robustes Industrie-HMI-Displaypanel mit CAN-Bus-Schnittstelle",
+      "summary": "Optisch gebondetes 7-Zoll-Industriedisplay (1000 cd/m²) mit zwei CAN-2.0B-Schnittstellen, IP65/IP67-Front und Handschuhbedienung.",
+      "description": "Als direkter Kabinenpartner zu SkyCommand-CAN-Joysticks stellt das SC-HMI70 Lastdiagramme, Hydraulikdrücke, Strahlruder-Telemetrie und Störmeldungen auch bei direkter Sonneneinstrahlung kontrastreich dar.",
+      "features": [
+        "7-Zoll-IPS-Display mit 1000 cd/m² und Optical Bonding gegen Beschlagen",
+        "Zwei galvanisch getrennte CAN-2.0B-Ports für SAE J1939 und CANopen",
+        "Handschuhtauglicher PCAP-Touch kombiniert mit 8 beleuchteten Funktionstasten",
+        "Frontschutzart IP65/IP67 und Betriebstemperatur von -30 °C bis +70 °C"
+      ],
+      "applications": [
+        "Kran-Lastmomentbegrenzer (LMB) und Kabinen-Telemetrie",
+        "Marine-Brücken- und Unterwasser-ROV-Statusmonitore",
+        "Bagger-, Radlader- und Traktor-Instrumententafeln"
+      ],
+      "selectionNotes": [
+        "Für Schalttafeleinbau oder rückseitige RAM-/VESA-Halterung geeignet.",
+        "Optional mit Analog-/AHD-Kameraeingängen für Winden- und Rückraumüberwachung."
+      ]
+    },
+    "sc-a80-operator-armrest": {
+      "name": "SC-A80 Modulare Ergonomische Bediener-Armlehnenkonsole",
+      "shortName": "SC-A80 Bediener-Armlehne",
+      "seoTitle": "SC-A80 Modulare Kran- & Kabinen-Armlehne | SkyCommand",
+      "seoDescription": "Ergonomische Sitzarmlehne mit zwei Hall-Joysticks, Not-Halt-Schalter, CAN-Bus-Tastatur und mehrachsiger Verstellung für OEM-Kabinen.",
+      "alt": "SC-A80 modulare ergonomische Kran- und Bagger-Bedienerarmlehne mit integrierten Joysticks",
+      "summary": "Sitzmontierbare Bedienerarmlehne mit integrierten Mehrachs-Hall-Joysticks, Not-Halt-Pilztaster und CAN-Bus-Tastatur als vormontierte OEM-Einheit.",
+      "description": "Die SC-A80 verkürzt die Kabinenmontage durch eine vorverdrahtete Links-/Rechts-Armlehne für gängige Schwingsitz-Schienen. Werkzeuglose Längs-, Höhen- und Neigungsverstellung entlastet Bediener im Schichtbetrieb.",
+      "features": [
+        "Vormontierte Dual-Hall-Joysticks, Not-Halt-Schalter und abgedichtete CAN-Tastatur",
+        "Werkzeuglose Längs-, Höhen- und Handgelenkswinkel-Verstellung",
+        "Zentraler Deutsch-HD30-/DT-Sammelstecker reduziert die Einbauzeit",
+        "Abrieb- und chemikalienbeständige PU-Armauflage für langen Schichtbetrieb"
+      ],
+      "applications": [
+        "Turmdrehkran-, Hafenkran- und Mobilkran-Fahrersitze",
+        "Muldenkipper, Radlader und Hydraulikbagger im Bergbau",
+        "Schwerlaststapler, Reachstacker und Gleisbaumaschinen"
+      ],
+      "selectionNotes": [
+        "Kompatibel mit den Joystick-Serien SC-J70, SC-J55 und SC-M60.",
+        "Senden Sie uns Ihr Sitzschienen-Bohrbild (z. B. Grammer / KAB) für passende Adapterplatten."
+      ]
+    }
+  }
+}

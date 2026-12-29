@@ -1,130 +1,155 @@
 "use client";
 
+import { useState } from "react";
+import Link from "next/link";
 import GradientText from "@/components/react-bits/GradientText";
-import FadeContent from "@/components/react-bits/FadeContent";
-import TiltedCard from "@/components/react-bits/TiltedCard";
+import {
+  PRODUCTS,
+  PRODUCT_CATEGORIES,
+  type ProductCategoryId,
+} from "@/data/products";
+import { getLocalizedPath, type Locale } from "@/lib/site";
+import type { Messages } from "@/lib/messages";
 
-const products = [
-  {
-    title: "Hall Effect Joystick",
-    desc: "Contactless magnetic sensing. 1/2/3 axis config. 10M+ cycle life.",
-    icon: "◈",
-    gradient: "from-sky-electric/20 to-sky-azure/5",
-    border: "border-sky-electric/30",
-  },
-  {
-    title: "Industrial Joystick",
-    desc: "IP67/IP68 rated. Rugged metal housing. -40°C to +85°C operating.",
-    icon: "⬡",
-    gradient: "from-sky-azure/20 to-sky-deep/5",
-    border: "border-sky-azure/30",
-  },
-  {
-    title: "CAN Bus Controller",
-    desc: "J1939/CANopen protocol. Integrated HMI. Real-time diagnostics.",
-    icon: "◎",
-    gradient: "from-sky-glow/20 to-sky-azure/5",
-    border: "border-sky-glow/30",
-  },
-  {
-    title: "Rugged HMI Panel",
-    desc: "Sunlight-readable display. IP65 front panel. Multi-touch interface.",
-    icon: "▣",
-    gradient: "from-sky-electric/20 to-sky-steel/5",
-    border: "border-sky-border",
-  },
-  {
-    title: "Operator Armrest",
-    desc: "Ergonomic design. Integrated joystick + switches. Vehicle mounting.",
-    icon: "⏣",
-    gradient: "from-sky-azure/20 to-sky-electric/5",
-    border: "border-sky-azure/30",
-  },
-];
+interface ProductCategoriesProps {
+  locale: Locale;
+  messages: Messages;
+  showHeading?: boolean;
+}
 
-export default function ProductCategories() {
+export default function ProductCategories({
+  locale,
+  messages,
+  showHeading = true,
+}: ProductCategoriesProps) {
+  const [selectedCategory, setSelectedCategory] = useState<"all" | ProductCategoryId>("all");
+
+  const visibleProducts =
+    selectedCategory === "all"
+      ? PRODUCTS
+      : PRODUCTS.filter((p) => p.category === selectedCategory);
+
   return (
-    <section id="products" className="relative py-24 sm:py-32 px-6">
+    <section id="products" className="deferred-section relative py-20 sm:py-28 px-6">
       <div className="max-w-7xl mx-auto">
-        {/* Section header */}
-        <FadeContent blur duration={800} className="text-center mb-16">
-          <GradientText
-            colors={["#48CAE4", "#00A8E8", "#0077B6", "#90E0EF"]}
-            animationSpeed={4}
-            className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tighter mb-4"
-          >
-            Product Portfolio
-          </GradientText>
-          <p className="text-sky-text-muted text-lg max-w-2xl mx-auto">
-            From precision Hall effect sensors to rugged CAN bus controllers — engineered
-            for the world&apos;s most demanding industrial environments.
-          </p>
-        </FadeContent>
-
-        {/* Bento grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 auto-rows-[280px]">
-          {/* Featured large card - spans 2 columns on lg */}
-          <FadeContent blur delay={0.1} className="lg:col-span-2 lg:row-span-2">
-            <div
-              className={`relative h-full rounded-2xl border border-sky-electric/30 bg-gradient-to-br from-sky-electric/10 via-sky-deep/80 to-sky-deep overflow-hidden group cursor-pointer`}
+        {showHeading && (
+          <div className="text-center mb-12">
+            <GradientText
+              colors={["#48CAE4", "#00A8E8", "#0077B6", "#90E0EF"]}
+              animationSpeed={4}
+              className="text-3xl sm:text-5xl font-bold tracking-tight mb-4"
             >
-              {/* Icon background */}
-              <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-bl from-sky-electric/20 to-transparent rounded-bl-full" />
-              <div className="absolute inset-0 p-8 flex flex-col justify-between">
-                <div>
-                  <span className="text-3xl">◈</span>
-                  <h3 className="text-3xl sm:text-4xl font-bold text-white mt-4 tracking-tight">
-                    Hall Effect Joystick
-                  </h3>
-                  <p className="text-sky-text-muted mt-3 max-w-md leading-relaxed">
-                    Our flagship contactless joystick series. Available in 1-axis, 2-axis,
-                    and 3-axis configurations with analog (0-5V), USB, or CAN bus output.
-                    Eliminates mechanical wear for over 10 million operating cycles.
-                  </p>
-                </div>
-                <div className="flex flex-wrap gap-2">
-                  {["1/2/3 Axis", "0-5V Analog", "USB HID", "CAN J1939", "IP67", "10M+ Cycles"].map(
-                    (tag) => (
-                      <span
-                        key={tag}
-                        className="px-3 py-1 text-xs font-mono rounded-full border border-sky-border bg-sky-glass text-sky-glow"
-                      >
-                        {tag}
-                      </span>
-                    )
-                  )}
-                </div>
-              </div>
-            </div>
-          </FadeContent>
+              {messages.portfolio.title}
+            </GradientText>
+            <p className="text-sky-text-muted text-base sm:text-lg max-w-3xl mx-auto">
+              {messages.portfolio.subtitle}
+            </p>
+          </div>
+        )}
 
-          {/* Remaining product cards */}
-          {products.slice(1).map((product, i) => (
-            <FadeContent key={product.title} blur delay={0.15 + i * 0.1}>
-              <div
-                className={`relative h-full rounded-2xl border ${product.border} bg-gradient-to-br ${product.gradient} via-sky-deep/90 to-sky-deep overflow-hidden group cursor-pointer hover:border-sky-electric/50 transition-all duration-500`}
+        {/* Category Filter Tabs */}
+        <div
+          role="tablist"
+          aria-label={messages.portfolio.title}
+          className="flex flex-wrap justify-center gap-2 mb-10"
+        >
+          <button
+            type="button"
+            role="tab"
+            aria-selected={selectedCategory === "all"}
+            onClick={() => setSelectedCategory("all")}
+            className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-medium border transition-colors cursor-pointer ${
+              selectedCategory === "all"
+                ? "bg-sky-electric border-sky-glow text-white"
+                : "bg-sky-glass border-sky-border text-sky-text-muted hover:text-white hover:border-sky-electric/50"
+            }`}
+          >
+            {messages.portfolio.allCategories} ({PRODUCTS.length})
+          </button>
+          {PRODUCT_CATEGORIES.map((catId) => {
+            const active = selectedCategory === catId;
+            return (
+              <button
+                key={catId}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => setSelectedCategory(catId)}
+                className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-medium border transition-colors cursor-pointer ${
+                  active
+                    ? "bg-sky-electric border-sky-glow text-white"
+                    : "bg-sky-glass border-sky-border text-sky-text-muted hover:text-white hover:border-sky-electric/50"
+                }`}
               >
-                <div className="absolute inset-0 p-6 flex flex-col justify-between">
+                {messages.portfolio.categories[catId]}
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Product Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          {visibleProducts.map((product) => {
+            const copy = messages.products[product.slug];
+            const detailHref = getLocalizedPath(locale, `/products/${product.slug}`);
+            return (
+              <article
+                key={product.slug}
+                className="product-card-container group flex flex-col rounded-2xl border border-sky-border bg-sky-mid/40 hover:border-sky-electric/60 overflow-hidden transition-colors"
+              >
+                <Link
+                  href={detailHref}
+                  className="relative bg-white p-4 aspect-[4/3] flex items-center justify-center overflow-hidden"
+                >
+                  <img
+                    src={product.image}
+                    alt={copy.alt}
+                    width={520}
+                    height={390}
+                    loading="lazy"
+                    className="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                  />
+                  <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded bg-sky-deep/90 text-sky-glow font-mono text-[11px] font-semibold">
+                    {product.modelCode}
+                  </span>
+                </Link>
+
+                <div className="p-5 flex-1 flex flex-col justify-between gap-4">
                   <div>
-                    <span className="text-2xl">{product.icon}</span>
-                    <h3 className="text-xl font-bold text-white mt-3 tracking-tight">
-                      {product.title}
+                    <div className="text-[11px] font-mono uppercase tracking-wider text-sky-glow mb-1.5">
+                      {messages.portfolio.categories[product.category]}
+                    </div>
+                    <h3 className="text-base font-bold text-white leading-snug">
+                      <Link href={detailHref} className="hover:text-sky-glow transition-colors">
+                        {copy.shortName}
+                      </Link>
                     </h3>
-                    <p className="text-sky-text-muted text-sm mt-2 leading-relaxed">
-                      {product.desc}
+                    <p className="text-xs text-sky-text-muted mt-2 leading-relaxed line-clamp-3">
+                      {copy.summary}
                     </p>
                   </div>
-                  <div className="flex items-center gap-2 text-sky-glow text-sm font-mono opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    <span>View Details</span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <line x1="5" y1="12" x2="19" y2="12" />
-                      <polyline points="12 5 19 12 12 19" />
-                    </svg>
+
+                  <div className="pt-3 border-t border-sky-border/40 flex flex-col gap-2.5">
+                    <div className="flex flex-wrap gap-1.5">
+                      <span className="px-2 py-0.5 rounded-md text-[11px] font-mono bg-sky-deep text-sky-ice border border-sky-border/50">
+                        {product.axes.split(" ")[0]}
+                      </span>
+                      <span className="px-2 py-0.5 rounded-md text-[11px] font-mono bg-sky-deep text-sky-ice border border-sky-border/50">
+                        {product.ipRating.split(" ")[0]}
+                      </span>
+                    </div>
+                    <Link
+                      href={detailHref}
+                      className="inline-flex items-center justify-between text-xs font-semibold text-sky-glow hover:text-white transition-colors"
+                    >
+                      <span>{messages.portfolio.viewDetails}</span>
+                      <span aria-hidden="true">→</span>
+                    </Link>
                   </div>
                 </div>
-              </div>
-            </FadeContent>
-          ))}
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>

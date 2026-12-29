@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
-const nextConfig: NextConfig = { output: "standalone",
-  images: { unoptimized: true },
-  typescript: { ignoreBuildErrors: true },
-  eslint: { ignoreDuringBuilds: true },
+
+const nextConfig: NextConfig = {
+  output: "standalone",
+  images: {
+    unoptimized: true,
+  },
 };
+
 export default nextConfig;

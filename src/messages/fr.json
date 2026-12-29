@@ -1,0 +1,440 @@
+{
+  "meta": {
+    "homeTitle": "SkyCommand | Joysticks Industriels CANopen, Grue & ROV",
+    "homeDescription": "Joysticks industriels à effet Hall, manettes IP67 CANopen/SAE J1939 pour grues, ROV sous-marins et pupitres IHM durcis pour OEM. Demandez vos plans CAD.",
+    "catalogTitle": "Catalogue Joysticks Industriels | CANopen Grue & ROV",
+    "catalogDescription": "Découvrez 8 modèles de joysticks industriels et IHM : manettes IP67 CANopen/J1939 pour grues, poignées ROV sous-marins et accoudoirs opérateur OEM."
+  },
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "blueOcean": "Série Grue & ROV",
+    "industries": "Secteurs",
+    "specs": "Spécifications",
+    "rfq": "Demander un devis",
+    "language": "Langue",
+    "quickInquiry": "Devis rapide"
+  },
+  "hero": {
+    "badge": "Interfaces de commande industrielle OEM / ODM",
+    "titleTop": "Commande de Précision",
+    "titleBottom": "Joysticks CANopen, Grue & ROV",
+    "description": "Joysticks multi-axes sans contact à effet Hall, manipulateurs IP67 CANopen et SAE J1939 pour grues, poignées de pilotage ROV sous-marin et écrans IHM durcis conçus pour les constructeurs OEM.",
+    "ctaQuote": "Demander devis & CAD",
+    "ctaCatalog": "Explorer les 8 modèles",
+    "scroll": "Défiler",
+    "heroImageAlt": "Pupitre de commande de cabine de grue industrielle équipé de joysticks multi-axes à effet Hall et d'un écran IHM durci"
+  },
+  "blueOceanSection": {
+    "badge": "Ingénierie spécialisée",
+    "title": "Série Grue CANopen / SAE J1939 & ROV Sous-Marin",
+    "subtitle": "Manipulateurs multi-axes à effet Hall développés sur mesure pour les ponts roulants, grues mobiles hydrauliques, systèmes offshore et consoles de pilotage ROV.",
+    "viewAll": "Voir tout le catalogue",
+    "viewSpecs": "Consulter la fiche technique",
+    "blueOceanTag": "Spécial Grue / ROV"
+  },
+  "portfolio": {
+    "title": "Gamme Complète de Produits",
+    "subtitle": "Du mini-joystick digital à effet Hall aux poignées de grue IP67 CANopen et écrans IHM lisibles en plein soleil — conçus pour un service industriel continu.",
+    "allCategories": "Tous les produits",
+    "viewDetails": "Voir specs & CAD",
+    "categories": {
+      "crane-multi-axis": "Grue Multi-Axes",
+      "subsea-rov": "Pilotage ROV Sous-Marin",
+      "hall-effect": "Digital Effet Hall",
+      "industrial": "Cardan Métal Renforcé",
+      "can-bus": "Modules Bus CAN",
+      "hmi-panel": "Écrans IHM Durcis",
+      "armrest": "Accoudoirs Opérateur"
+    }
+  },
+  "industries": {
+    "title": "Secteurs & Cabines Critiques",
+    "subtitle": "Conçus pour résister aux chocs, à l'humidité, au brouillard salin et aux interférences électromagnétiques sur engins mobiles et passerelles maritimes.",
+    "items": [
+      {
+        "title": "Grues & Levage",
+        "desc": "Joysticks multi-axes redondants CANopen et SAE J1939 pour grues mobiles, cabines de grues à tour, portiques portuaires RTG/STS et grues auxiliaires."
+      },
+      {
+        "title": "ROV Sous-Marin & Marine",
+        "desc": "Manettes étanches IP68 en façade avec axe inox 316L pour pupitres de pilotage ROV, navires d'inspection éolienne offshore et consoles de passerelle DP."
+      },
+      {
+        "title": "Mines & Excavation",
+        "desc": "Poignées à électronique surmoulée avec molettes proportionnelles et gâchette homme-mort pour foreuses, chargeuses souterraines et pelles hydrauliques."
+      },
+      {
+        "title": "Agriculture & Sylviculture",
+        "desc": "Poignées multifonctions ISOBUS (ISO 11783) et SAE J1939 conçues pour les moissonneuses, porteurs forestiers et pulvérisateurs de -40 °C à +85 °C."
+      },
+      {
+        "title": "Stations Sol UAV",
+        "desc": "Mini-joysticks 3 axes à effet Hall sans jeu avec sortie USB HID et CAN pour stations de contrôle de drones industriels et nacelles optroniques EO/IR."
+      },
+      {
+        "title": "Manutention & AGV",
+        "desc": "Joysticks proportionnels compacts et accoudoirs modulaires de cabine pour chariots lourds, reachstackers et véhicules industriels autonomes."
+      }
+    ]
+  },
+  "specs": {
+    "title": "Spécifications d'Ingénierie",
+    "subtitle": "Paramètres électriques, mécaniques et environnementaux vérifiés sur chaque série de production.",
+    "metrics": [
+      { "value": "10 M+", "label": "Cycles mécaniques (effet Hall)" },
+      { "value": "IP67 / IP68", "label": "Options d'étanchéité IEC 60529" },
+      { "value": "-40 °C à +85 °C", "label": "Plage thermique industrielle" },
+      { "value": "12 bits", "label": "Résolution CANopen / SAE J1939" }
+    ],
+    "groups": [
+      {
+        "category": "Bus de terrain & Sorties signal",
+        "items": ["CANopen (CiA 301 / CiA 401)", "SAE J1939 (125 / 250 / 500 kbit/s)", "Double analogique redondant 0,5–4,5 V", "USB 2.0 HID / RS-485 Modbus", "Sortie PWM proportionnelle pour vannes"]
+      },
+      {
+        "category": "Configurations d'axes & poignées",
+        "items": ["Levier 1 axe à friction ou rappel ressort", "Cardan métal lourd 2 axes XY", "3 axes XYZ rotatif & molette profondeur ROV", "Poignée multifonction (molettes + homme-mort)", "Crantages mécaniques et grilles sur mesure"]
+      },
+      {
+        "category": "Protection environnementale",
+        "items": ["Étanchéité IP67 dessus panneau (IEC 60529)", "Façade marine IP68 + axe inox 316L", "Électronique résinée & connecteurs Deutsch DT", "Résistance au brouillard salin ISO 9227", "Protection load-dump ISO 16750-2"]
+      },
+      {
+        "category": "Normes & Contrôle qualité",
+        "items": ["Directives CE et RoHS", "CEM industrielle EN 61000-6-2 / 6-4", "CEM engins mobiles ISO 13766", "Vérification d'étanchéité IEC 60529", "Calibration de linéarité 100 % en fin de ligne"]
+      }
+    ]
+  },
+  "faq": {
+    "title": "Guide de Sélection Technique",
+    "subtitle": "Points de contrôle essentiels pour vos projets d'intégration grue, ROV marin et engins OEM.",
+    "items": [
+      {
+        "q": "Comment choisir entre CANopen (CiA 401) et SAE J1939 pour une cabine de grue ou un pupitre ROV ?",
+        "a": "Choisissez SAE J1939 (trames BJM1/EJM1 à 250 ou 500 kbit/s) pour les grues mobiles diesel-hydrauliques, pelles et véhicules hors route. Privilégiez CANopen (CiA 301/401 avec mappage TPDO configurable et supervision heartbeat) pour les ponts roulants électriques, treuils pilotés par API et consoles ROV sous-marines. Les SC-J70 et SC-J55 supportent les deux profils."
+      },
+      {
+        "q": "Pourquoi utiliser des capteurs à effet Hall redondants plutôt que des potentiomètres sur les grues ?",
+        "a": "Les potentiomètres reposent sur un curseur mécanique qui s'use sous les vibrations et l'humidité. Nos capteurs à effet Hall sans contact à double redondance délivrent deux rampes inversées (par ex. 0,5–4,5 V et 4,5–0,5 V), permettant à votre automate de vérifier la cohérence du signal en temps réel sur plus de 10 millions de cycles."
+      },
+      {
+        "q": "Quels matériaux et étanchéités recommandez-vous pour les consoles de pilotage ROV et ponts offshore ?",
+        "a": "Pour les passerelles maritimes et conteneurs ROV exposés aux embruns et lavages, nous recommandons le SC-ROV90 avec axe en acier inoxydable 316L, soufflet EPDM, joint de façade IP68 et connecteurs étanches circulaires ou M12 afin d'éviter la corrosion galvanique."
+      },
+      {
+        "q": "Pouvez-vous personnaliser la grille, le couple de rappel, le Node ID CAN et le faisceau Deutsch ?",
+        "a": "Oui. Pour vos séries OEM, nous configurons la force de rappel X/Y/Z, les axes à maintien par friction, les fichiers CANopen EDS ou J1939 DBC, les faisceaux sertis Deutsch DT ou AMP Superseal ainsi que les modèles 3D STEP avant l'usinage des prototypes."
+      }
+    ]
+  },
+  "whyUs": {
+    "title": "Partenariat d'Ingénierie OEM",
+    "subtitle": "Un accompagnement technique direct, des fichiers 3D CAD jusqu'au paramétrage du firmware bus CAN.",
+    "cta": "Échanger sur votre cahier des charges",
+    "items": [
+      {
+        "title": "Poignées & faisceaux OEM sur mesure",
+        "desc": "Adaptez les angles de débattement, couples ressort, grilles à crans, boutons et brochages Deutsch/AMP à l'ergonomie de votre cabine."
+      },
+      {
+        "title": "Fichiers CANopen EDS & J1939 DBC prêts",
+        "desc": "Node IDs, débits, fréquences heartbeat et trames BJM/EJM préconfigurés en usine pour accélérer la mise en service sur votre banc API."
+      },
+      {
+        "title": "Prototypage rapide",
+        "desc": "Plans 3D STEP et schémas de brochage fournis dès l'étude, suivis d'échantillons fonctionnels usinés CNC en 2 à 3 semaines."
+      },
+      {
+        "title": "Contrôle 100 % linéarité & étanchéité",
+        "desc": "Chaque joystick subit un étalonnage de zone morte, un test de linéarité Hall sur toute la course et une inspection d'étanchéité avant expédition."
+      },
+      {
+        "title": "Pérennité plateforme long terme",
+        "desc": "Découpes de montage stables, soufflets de rechange et gestion pluriannuelle du cycle de vie des composants pour vos flottes OEM."
+      },
+      {
+        "title": "Dialogue direct entre ingénieurs",
+        "desc": "Échangez directement par e-mail ou WhatsApp avec nos ingénieurs matériel sur les schémas, la mise à la masse CEM et la validation d'échantillons."
+      }
+    ]
+  },
+  "rfq": {
+    "title": "Demander un Devis Technique",
+    "subtitle": "Indiquez votre nombre d'axes, protocole bus, indice IP et volume cible. Notre équipe d'ingénieurs vous répond sous 24 heures.",
+    "directLabel": "Bureau technique direct",
+    "name": "Nom complet *",
+    "namePlaceholder": "Marc Laurent",
+    "company": "Entreprise *",
+    "companyPlaceholder": "Atlantique Levage Industriel SAS",
+    "email": "E-mail professionnel *",
+    "emailPlaceholder": "ingenierie@entreprise.fr",
+    "phone": "Téléphone / WhatsApp",
+    "phonePlaceholder": "+1 (786) 408-2951",
+    "country": "Pays / Région",
+    "countryPlaceholder": "ex. France, Belgique, Suisse",
+    "application": "Application cible",
+    "selectApplication": "Sélectionnez une application",
+    "appOptions": {
+      "crane": "Grues & Levage (CANopen / J1939)",
+      "rov": "ROV Sous-Marin & Console Marine",
+      "mining": "Mines & Pelle Hydraulique",
+      "agricultural": "Agriculture & Sylviculture (ISOBUS)",
+      "uav": "Station Sol UAV",
+      "forklift": "Chariot, Nacelle & AGV",
+      "other": "Autre engin OEM"
+    },
+    "quantity": "Quantité estimée",
+    "quantityPlaceholder": "ex. 50 pcs pilote / 500 pcs/an",
+    "message": "Exigences techniques *",
+    "messagePlaceholder": "Précisez la référence (ex. SC-J70-CAN ou SC-ROV90-3D), le nombre d'axes, le débit CANopen/J1939, l'indice IP67/IP68 ou le connecteur souhaité…",
+    "submit": "Préparer et envoyer le devis",
+    "privacy": "Votre demande technique est traitée en toute confidentialité par notre service technico-commercial.",
+    "successTitle": "Votre demande de devis est prête",
+    "successBody": "Merci. Transmettez directement le récapitulatif ci-dessous par e-mail ou WhatsApp pour une réponse rapide d'un ingénieur.",
+    "sendEmailBtn": "Ouvrir par e-mail (sales@100joystick.com)",
+    "sendWhatsappBtn": "Envoyer via WhatsApp",
+    "resetBtn": "Nouvelle demande"
+  },
+  "popover": {
+    "triggerLabel": "Devis rapide",
+    "title": "Service Technique Commercial Direct",
+    "subtitle": "Recevez fiches techniques, plans 3D STEP, fichiers CANopen EDS / J1939 DBC et tarifs échantillons sous 24 heures.",
+    "emailLabel": "Écrire à l'équipe technique",
+    "whatsappLabel": "Contacter un ingénieur sur WhatsApp",
+    "rfqLink": "Ouvrir le formulaire de devis complet",
+    "closeLabel": "Fermer le panneau de devis rapide"
+  },
+  "productDetail": {
+    "backToCatalog": "Retour au catalogue produits",
+    "specTableTitle": "Spécifications Techniques",
+    "keyFeaturesTitle": "Points Forts d'Ingénierie",
+    "applicationsTitle": "Applications Cibles",
+    "selectionNotesTitle": "Notes d'Intégration & Commande",
+    "requestCadBtn": "Demander fiche & STEP 3D CAD",
+    "whatsappSpecBtn": "Question ingénieur sur WhatsApp",
+    "relatedTitle": "Modules de Commande Associés",
+    "labels": {
+      "modelCode": "Référence",
+      "axes": "Configuration d'axes",
+      "ipRating": "Indice de protection",
+      "protocols": "Signal / Bus de terrain",
+      "supplyVoltage": "Tension d'alimentation",
+      "operatingTemp": "Température de service",
+      "cycleLife": "Durée de vie mécanique",
+      "connector": "Connecteur standard",
+      "compliance": "Normes & Essais"
+    }
+  },
+  "footer": {
+    "tagline": "Joysticks sans contact à effet Hall, manipulateurs IP67 CANopen/SAE J1939 pour grues, manettes ROV sous-marines et pupitres IHM durcis pour OEM internationaux.",
+    "productsHeading": "Produits",
+    "solutionsHeading": "Applications",
+    "contactHeading": "Contact Technique",
+    "languagesHeading": "Langues",
+    "emailLabel": "E-mail",
+    "whatsappLabel": "WhatsApp",
+    "copyright": "SkyCommand Industrial Control Systems. Tous droits réservés.",
+    "legalNote": "Matériel de commande industrielle B2B OEM/ODM — 100joystick.com"
+  },
+  "products": {
+    "sc-j70-can-crane": {
+      "name": "SC-J70 Joystick Grue 3 Axes Effet Hall IP67 CANopen / SAE J1939",
+      "shortName": "SC-J70 Joystick Grue CANopen",
+      "seoTitle": "SC-J70 Joystick Grue IP67 CANopen & J1939 | SkyCommand",
+      "seoDescription": "Joystick grue 3 axes effet Hall redondant avec sortie CANopen CiA 401 et SAE J1939, IP67, connecteur Deutsch DT et durée de vie > 10 M cycles.",
+      "alt": "SC-J70 joystick de grue industriel multi-axes à effet Hall IP67 avec interface CANopen et SAE J1939",
+      "summary": "Manipulateur de grue lourd 3 axes sans contact à effet Hall avec double redondance, bus CANopen CiA 401 / SAE J1939 et étanchéité IP67 au-dessus du panneau.",
+      "description": "Conçu pour les grues à tour, grues mobiles hydrauliques et portiques portuaires, le SC-J70 associe un cardan métallique forgé à des capteurs à effet Hall 12 bits double canal. Son électronique étanche et son faisceau Deutsch DT06-6S résistent à la pluie, à la poussière et aux démarrages à -40 °C tout en offrant une zone morte configurable, une gâchette homme-mort et un axe Z proportionnel.",
+      "features": [
+        "Capteurs à effet Hall sans contact à double redondance sur X/Y/Z avec diagnostic temps réel",
+        "Interface bus configurable en usine : CANopen (CiA 301/401) ou SAE J1939 (250/500 kbit/s)",
+        "Étanchéité IP67 au-dessus du panneau avec soufflet EPDM et connecteur Deutsch DT06-6S",
+        "Cardan métallique renforcé supportant une charge de rupture d'urgence ≥ 450 N",
+        "Gâchette homme-mort et double molette proportionnelle en option"
+      ],
+      "applications": [
+        "Cabines de grues mobiles télescopiques et tout-terrain",
+        "Postes opérateur de grues à tour et ponts roulants",
+        "Pupitres de portiques portuaires RTG / STS",
+        "Grues auxiliaires hydrauliques sur camion"
+      ],
+      "selectionNotes": [
+        "Précisez le profil bus souhaité (Node ID CANopen ou Source Address SAE J1939) lors de la commande d'échantillon.",
+        "Disponible avec rappel ressort au neutre, crantages mécaniques étagés ou maintien par friction sur l'axe Y."
+      ]
+    },
+    "sc-rov90-subsea": {
+      "name": "SC-ROV90 Joystick Pilotage ROV Sous-Marin 3 Axes Effet Hall Redondant",
+      "shortName": "SC-ROV90 Joystick ROV Sous-Marin",
+      "seoTitle": "SC-ROV90 Joystick ROV Sous-Marin 3 Axes | SkyCommand",
+      "seoDescription": "Joystick marin 3 axes effet Hall pour ROV sous-marin avec façade IP68, axe inox 316L, molette de profondeur Z et sorties CANopen, RS-485 Modbus ou USB HID.",
+      "alt": "SC-ROV90 joystick étanche 3 axes marine et ROV sous-marin avec axe en acier inoxydable 316L",
+      "summary": "Manette de pilotage ROV et marine 3 axes avec axe inox 316L, étanchéité de façade IP68 et sorties effet Hall à double redondance.",
+      "description": "Développé pour les consoles de pilotage ROV sous-marines, les systèmes LARS et les passerelles offshore, le SC-ROV90 assure une commande fluide en Surge, Sway et Yaw complétée par une molette proportionnelle de profondeur Z. L'acier inoxydable 316L et l'aluminium marin anodisé résistent au brouillard salin, tandis que les sorties CANopen, RS-485 Modbus ou USB HID facilitent l'intégration logicielle.",
+      "features": [
+        "Manche 3 axes proportionnels (Surge/Sway/Yaw) + molette Hall intégrée pour la profondeur Z",
+        "Joint de façade console IP68 avec axe inox 316L et finition anticorrosion brouillard salin",
+        "Double capteur Hall à vérification croisée pour un maintien de position sans dérive",
+        "Protocoles au choix : CANopen, RS-485 Modbus RTU, USB HID ou double analogique 0–5 V",
+        "4 boutons étanches sur la poignée pour inclinaison caméra, cap automatique et verrouillage"
+      ],
+      "applications": [
+        "Consoles de pilotage ROV classe travail et classe observation",
+        "Navires d'inspection d'éoliennes offshore et câbles sous-marins",
+        "Pupitres de pont pour systèmes de mise à l'eau LARS",
+        "Consoles de positionnement dynamique (DP) et propulseurs azimutaux"
+      ],
+      "selectionNotes": [
+        "Indiquez l'épaisseur du panneau (2–8 mm) et l'orientation du connecteur arrière circulaire/M12.",
+        "Bague rétroéclairée 24 VDC dimmable disponible en option pour passerelles et conteneurs ROV sombres."
+      ]
+    },
+    "sc-j55-j1939-armrest": {
+      "name": "SC-J55 Poignée Multifonction Grue & Pelle SAE J1939 Renforcée",
+      "shortName": "SC-J55 Poignée Multifonction J1939",
+      "seoTitle": "SC-J55 Poignée Grue & Pelle SAE J1939 | SkyCommand",
+      "seoDescription": "Poignée multifonction SAE J1939 et CANopen avec deux molettes proportionnelles effet Hall, carte résinée IP67 et protection ISO 16750-2 pour engins lourds.",
+      "alt": "SC-J55 poignée multifonction renforcée SAE J1939 pour grue et pelle hydraulique avec molettes proportionnelles",
+      "summary": "Poignée ergonomique renforcée SAE J1939 intégrant 2 molettes proportionnelles à effet Hall, 4 boutons IP67 et une électronique résinée haute vibration.",
+      "description": "Conçue pour les cabines d'engins hors route soumis à de forts chocs, la SC-J55 associe un cardan 2 axes à effet Hall à une poignée ergonomique pilotant flèche, balancier, tiltrotateur et grappin sur un seul bus SAE J1939 ou CANopen. L'électronique surmoulée et la protection ISO 16750-2 garantissent la stabilité sur réseaux 12 V et 24 V.",
+      "features": [
+        "Base cardan 2 axes Hall + 2 molettes proportionnelles Hall pour distributeurs auxiliaires",
+        "4 boutons tactiles IP67 en façade plus gâchette arrière de présence opérateur",
+        "Sortie native SAE J1939 (BJM1/EJM1) et CANopen avec immunité surtensions ISO 16750-2",
+        "Circuit imprimé entièrement résiné conçu pour les vibrations continues (10–500 Hz)",
+        "Coques ergonomiques main gauche et main droite pour installation sur double accoudoir"
+      ],
+      "applications": [
+        "Pelles hydrauliques lourdes et accessoires tiltrotateurs",
+        "Abatteuses forestières, porteurs et grues forestières",
+        "Foreuses minières souterraines et engins de boulonnage",
+        "Grues télescopiques et pompes à béton sur porteur"
+      ],
+      "selectionNotes": [
+        "Disponible par paire appairée main gauche (SC-J55-L) et main droite (SC-J55-R).",
+        "Capuchons de boutons colorés et symboles hydrauliques ISO gravés au laser sur demande."
+      ]
+    },
+    "sc-h20-hall-fingertip": {
+      "name": "SC-H20 Mini-Joystick Digital Compact 2/3 Axes à Effet Hall",
+      "shortName": "SC-H20 Mini-Joystick Effet Hall",
+      "seoTitle": "SC-H20 Mini-Joystick 3 Axes Effet Hall | SkyCommand",
+      "seoDescription": "Mini-joystick digital compact 2/3 axes sans contact à effet Hall avec sortie 0,5–4,5 V, USB HID ou CANopen pour stations sol UAV et pupitres PTZ.",
+      "alt": "SC-H20 mini-joystick industriel compact 3 axes à effet Hall pour montage panneau et station sol UAV",
+      "summary": "Mini-joystick de panneau compact 1/2/3 axes à effet Hall offrant un rappel au centre précis pour stations sol UAV, caméras PTZ et bancs de mesure.",
+      "description": "Le SC-H20 assure un micro-positionnement fluide dans les boîtiers compacts à faible profondeur d'encastrement. Les capteurs Hall sans contact éliminent toute dérive de zone morte sur plus de 10 millions de cycles, avec option 3e axe rotatif Z et interfaces USB HID ou CANopen.",
+      "features": [
+        "Faible profondeur sous panneau adaptée aux valises portables de contrôle UAV",
+        "Configurations 1, 2 ou 3 axes (rotation Z) à très faible hystérésis",
+        "Sorties 0,5–4,5 V analogique, USB 2.0 HID ou CANopen au choix",
+        "Étanchéité IP65 standard avec soufflet extérieur IP67 en option"
+      ],
+      "applications": [
+        "Stations sol de drones industriels UAV et nacelles caméras",
+        "Pupitres de caméras PTZ de sécurité et régies vidéo",
+        "Boîtiers portables de télécommande industrielle et bancs de test"
+      ],
+      "selectionNotes": [
+        "Choisissez un pommeau conique, cranté ou rotatif axe Z lors de l'échantillonnage.",
+        "La version USB HID fonctionne sans pilote sous Windows et Linux."
+      ]
+    },
+    "sc-m60-industrial-heavy": {
+      "name": "SC-M60 Joystick Industriel Renforcé 2 Axes à Cardan Métallique",
+      "shortName": "SC-M60 Joystick Cardan Métal",
+      "seoTitle": "SC-M60 Joystick Industriel IP67 Cardan Métal | SkyCommand",
+      "seoDescription": "Joystick industriel 1/2 axe à cardan aluminium, étanchéité IP67, alimentation 9–36 VDC et sortie analogique, PWM ou J1939 pour nacelles élévatrices.",
+      "alt": "SC-M60 joystick industriel renforcé 2 axes à cardan métallique pour nacelles élévatrices et engins",
+      "summary": "Joystick industriel à cardan aluminium haute résistance conçu pour les nacelles ciseaux, bras élévateurs, véhicules municipaux et paniers extérieurs.",
+      "description": "Conçu pour résister à l'utilisation avec des gants, à la pluie et aux chocs dans les paniers de nacelles élévatrices, le SC-M60 associe un axe acier trempé et un soufflet IP67 à des sorties double analogique, PWM proportionnel ou SAE J1939.",
+      "features": [
+        "Châssis cardan métal moulé prévu pour un usage intensif extérieur avec gants",
+        "Alimentation large 9–36 VDC avec protection contre inversion de polarité et court-circuit",
+        "Option basculeur levage/translation et palette de validation homme-mort",
+        "Empreinte de montage compatible avec les boîtiers de nacelles standards"
+      ],
+      "applications": [
+        "Nacelles ciseaux et plateformes élévatrices télescopiques ou articulées",
+        "Balayeuses municipales, chasse-neige et camions nacelles",
+        "Chariots de transfert sur rail et tracteurs industriels"
+      ],
+      "selectionNotes": [
+        "Spécifiez un axe simple à friction ou une grille 2 axes à rappel ressort.",
+        "Longueur du câble Deutsch DT04-6P personnalisable de 150 mm à 1 500 mm."
+      ]
+    },
+    "sc-c40-canbus-module": {
+      "name": "SC-C40 Module Console de Commande Multi-Axes CANopen / J1939",
+      "shortName": "SC-C40 Console Bus CAN",
+      "seoTitle": "SC-C40 Module Console CANopen & J1939 | SkyCommand",
+      "seoDescription": "Module console étanche IP67 réunissant deux joysticks Hall et 8 interrupteurs sur un seul bus CANopen ou SAE J1939 avec LED de diagnostic.",
+      "alt": "SC-C40 contrôleur principal de cabine de grue industrielle et console multi-axes bus CAN",
+      "summary": "Console intégrée double joystick et interrupteurs étanches regroupant les commandes de cabine sur un unique faisceau CANopen, SAE J1939 ou ISOBUS.",
+      "description": "Le SC-C40 simplifie le câblage cabine en combinant deux joysticks Hall sans contact, huit interrupteurs rétroéclairés IP67 et un diagnostic bus dans un nœud CAN pré-testé à double connecteur Deutsch DT04-12P.",
+      "features": [
+        "Regroupe deux joysticks Hall et 8 interrupteurs étanches sur un nœud CAN unique",
+        "Boîtier aluminium étanche IP67 avec finition industrielle antireflet",
+        "Voyants LED d'état du bus et de défaut pour un dépannage terrain rapide",
+        "Compatible CANopen CiA 401, SAE J1939 et ISO 11783 (ISOBUS)"
+      ],
+      "applications": [
+        "Postes de commande de ponts roulants et engins portuaires",
+        "Équipements agricoles autonomes et groupes de concassage mobiles",
+        "Véhicules d'intervention spéciaux et centrales hydrauliques mobiles"
+      ],
+      "selectionNotes": [
+        "Sérigraphie personnalisée de la façade et kits d'icônes disponibles dès 25 unités.",
+        "Résistance de terminaison CAN 120 Ω activable par logiciel en option."
+      ]
+    },
+    "sc-hmi70-sunlight": {
+      "name": "SC-HMI70 Écran IHM Durci 7 Pouces Lisible au Soleil Bus CAN",
+      "shortName": "SC-HMI70 IHM 7 Pouces Durci",
+      "seoTitle": "SC-HMI70 Écran IHM 7 Pouces IP67 CAN Bus | SkyCommand",
+      "seoDescription": "Écran IHM durci 7 pouces 1000 nits à collage optique avec double port CANopen/SAE J1939, façade IP65/IP67 et tactile compatible gants plus touches.",
+      "alt": "SC-HMI70 panneau d'affichage IHM industriel durci 7 pouces lisible au soleil avec interface bus CAN",
+      "summary": "Afficheur industriel 7 pouces 1 000 nits à collage optique avec double port CAN 2.0B, façade IP65/IP67 et écran tactile utilisable avec des gants.",
+      "description": "Partenaire naturel des joysticks CANopen et SAE J1939 SkyCommand, le SC-HMI70 affiche abaques de charge, pressions hydrauliques, télémétrie propulseurs et alarmes même en plein soleil. Ses deux connecteurs arrière AMPSEAL 23 broches offrent deux canaux CAN isolés et des entrées caméra.",
+      "features": [
+        "Dalle IPS 7 pouces 1 000 nits à collage optique anti-buée",
+        "Deux ports CAN 2.0B isolés gérant simultanément SAE J1939 et CANopen",
+        "Tactile capacitif compatible gants mouillés + 8 touches physiques rétroéclairées",
+        "Façade IP65/IP67 et plage de fonctionnement de -30 °C à +70 °C"
+      ],
+      "applications": [
+        "Limiteurs de moment de charge (LMI) et télémétrie de cabine de grue",
+        "Moniteurs de passerelle marine et supervision surface pour ROV",
+        "Tableaux de bord de pelles, chargeuses et tracteurs agricoles"
+      ],
+      "selectionNotes": [
+        "Montage encastré en panneau ou sur support arrière RAM / VESA.",
+        "Entrées caméra analogiques/AHD en option pour la surveillance treuil et recul."
+      ]
+    },
+    "sc-a80-operator-armrest": {
+      "name": "SC-A80 Accoudoir Opérateur Modulaire Ergonomique avec Joysticks",
+      "shortName": "SC-A80 Accoudoir Opérateur",
+      "seoTitle": "SC-A80 Accoudoir Opérateur Grue & Cabine | SkyCommand",
+      "seoDescription": "Accoudoir ergonomique pour siège de grue et d'engin intégrant deux joysticks Hall, arrêt d'urgence, clavier CAN et réglages multi-axes.",
+      "alt": "SC-A80 accoudoir opérateur modulaire ergonomique pour grue et pelle avec joysticks intégrés",
+      "summary": "Accoudoir de siège complet intégrant joysticks multi-axes à effet Hall, arrêt d'urgence coup-de-poing et clavier bus CAN dans un sous-ensemble OEM prêt à monter.",
+      "description": "Le SC-A80 accélère l'assemblage cabine OEM grâce à un ensemble gauche/droit précâblé compatible avec les principaux rails de sièges suspendus. Les réglages longitudinaux, en hauteur et d'inclinaison assurent le confort sur des postes de 12 heures, avec accès maintenance simplifié aux connecteurs Deutsch.",
+      "features": [
+        "Double joystick Hall, arrêt d'urgence et clavier CAN étanche pré-intégrés",
+        "Réglages ergonomiques sans outil en profondeur, hauteur et angle du poignet",
+        "Faisceau unique Deutsch HD30 / DT minimisant le temps d'installation en cabine",
+        "Coussin en polyuréthane résistant à l'abrasion et aux fluides hydrauliques"
+      ],
+      "applications": [
+        "Sièges opérateur de grues à tour, grues portuaires et grues mobiles",
+        "Tombereaux miniers, chargeuses sur pneus et pelles hydrauliques",
+        "Chariots élévateurs lourds, reachstackers et engins ferroviaires"
+      ],
+      "selectionNotes": [
+        "Compatible avec les familles de joysticks SC-J70, SC-J55 et SC-M60.",
+        "Transmettez votre entraxe de rail de siège (Grammer / KAB / Sears) pour platine d'adaptation."
+      ]
+    }
+  }
+}

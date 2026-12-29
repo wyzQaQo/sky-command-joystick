@@ -1,4 +1,10 @@
 node_modules/
 .next/
+.open-next/
+.wrangler/
 out/
 *.log
+.env*
+tsconfig.tsbuildinfo
+*.bak
+*_contact_sheet.jpg

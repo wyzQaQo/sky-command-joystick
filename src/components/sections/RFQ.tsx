@@ -3,8 +3,15 @@
 import { useState } from "react";
 import GradientText from "@/components/react-bits/GradientText";
 import FadeContent from "@/components/react-bits/FadeContent";
+import { CONTACT_EMAIL, WHATSAPP_DISPLAY, WHATSAPP_URL } from "@/lib/site";
+import type { Messages } from "@/lib/messages";
 
-export default function RFQ() {
+interface RFQProps {
+  messages: Messages;
+  defaultProductCode?: string;
+}
+
+export default function RFQ({ messages, defaultProductCode = "" }: RFQProps) {
   const [formData, setFormData] = useState({
     name: "",
     company: "",
@@ -13,11 +20,13 @@ export default function RFQ() {
     country: "",
     application: "",
     quantity: "",
-    message: "",
+    message: defaultProductCode ? `Model: ${defaultProductCode}\n` : "",
   });
   const [submitted, setSubmitted] = useState(false);
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
+  const handleChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
+  ) => {
     setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
@@ -26,160 +35,257 @@ export default function RFQ() {
     setSubmitted(true);
   };
 
+  const summaryLines = [
+    `Name: ${formData.name}`,
+    `Company: ${formData.company}`,
+    `Email: ${formData.email}`,
+    formData.phone ? `Phone/WhatsApp: ${formData.phone}` : "",
+    formData.country ? `Country: ${formData.country}` : "",
+    formData.application ? `Application: ${formData.application}` : "",
+    formData.quantity ? `Estimated Qty: ${formData.quantity}` : "",
+    `Requirements:\n${formData.message}`,
+  ]
+    .filter(Boolean)
+    .join("\n");
+
+  const mailtoHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
+    `RFQ: ${formData.company || "OEM Joystick Inquiry"}`
+  )}&body=${encodeURIComponent(summaryLines)}`;
+
+  const whatsappHref = `${WHATSAPP_URL}?text=${encodeURIComponent(
+    `SkyCommand RFQ\n${summaryLines}`
+  )}`;
+
   return (
-    <section id="rfq" className="relative py-24 sm:py-32 px-6">
-      <div className="absolute inset-0 bg-gradient-to-b from-sky-deep via-sky-deep/95 to-sky-deep" />
+    <section id="rfq" className="deferred-section relative py-20 sm:py-28 px-6 border-t border-sky-border/40">
       <div className="relative max-w-4xl mx-auto">
-        <FadeContent blur duration={800} className="text-center mb-12">
+        <FadeContent blur duration={700} className="text-center mb-10">
           <GradientText
             colors={["#48CAE4", "#00A8E8", "#0077B6", "#90E0EF"]}
             animationSpeed={4}
-            className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tighter mb-4"
+            className="text-3xl sm:text-5xl font-bold tracking-tight mb-4"
           >
-            Request a Quote
+            {messages.rfq.title}
           </GradientText>
-          <p className="text-sky-text-muted text-lg">
-            Tell us about your project. Our engineering team responds within 24 hours.
+          <p className="text-sky-text-muted text-base sm:text-lg max-w-2xl mx-auto">
+            {messages.rfq.subtitle}
           </p>
+
+          {/* Direct contact strip */}
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm">
+            <span className="text-sky-text-muted">{messages.rfq.directLabel}:</span>
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="font-mono text-sky-glow hover:text-white underline underline-offset-4"
+            >
+              {CONTACT_EMAIL}
+            </a>
+            <span className="text-sky-border" aria-hidden="true">|</span>
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-mono text-emerald-300 hover:text-emerald-200 underline underline-offset-4"
+            >
+              WhatsApp {WHATSAPP_DISPLAY}
+            </a>
+          </div>
         </FadeContent>
 
-        <FadeContent blur delay={0.2}>
+        <FadeContent blur delay={0.12}>
           {submitted ? (
-            <div className="text-center p-12 rounded-3xl border border-sky-electric/40 bg-sky-glass/20 backdrop-blur-sm">
-              <div className="w-20 h-20 mx-auto mb-6 rounded-full bg-sky-electric/20 border border-sky-electric/40 flex items-center justify-center">
-                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#48CAE4" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <div className="text-center p-8 sm:p-10 rounded-3xl border border-sky-electric/40 bg-sky-mid/50 backdrop-blur-sm">
+              <div className="w-16 h-16 mx-auto mb-5 rounded-full bg-sky-electric/20 border border-sky-electric/40 flex items-center justify-center">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#48CAE4" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <polyline points="20 6 9 17 4 12" />
                 </svg>
               </div>
-              <h3 className="text-2xl font-bold text-white mb-2">Quote Request Received</h3>
-              <p className="text-sky-text-muted">
-                Our engineering team will review your requirements and respond within 24 hours.
+              <h3 className="text-2xl font-bold text-white mb-2">
+                {messages.rfq.successTitle}
+              </h3>
+              <p className="text-sky-text-muted text-sm max-w-xl mx-auto mb-6">
+                {messages.rfq.successBody}
               </p>
+
+              <pre className="text-left text-xs font-mono text-sky-ice bg-sky-deep/90 border border-sky-border rounded-xl p-4 mb-6 overflow-x-auto whitespace-pre-wrap">
+                {summaryLines}
+              </pre>
+
+              <div className="flex flex-col sm:flex-row justify-center gap-3">
+                <a
+                  href={mailtoHref}
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-sky-electric hover:bg-sky-azure text-white text-sm font-semibold transition-colors"
+                >
+                  {messages.rfq.sendEmailBtn}
+                </a>
+                <a
+                  href={whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold transition-colors"
+                >
+                  {messages.rfq.sendWhatsappBtn}
+                </a>
+                <button
+                  type="button"
+                  onClick={() => setSubmitted(false)}
+                  className="inline-flex items-center justify-center px-5 py-3 rounded-xl border border-sky-border text-sky-text-muted hover:text-white text-sm transition-colors cursor-pointer"
+                >
+                  {messages.rfq.resetBtn}
+                </button>
+              </div>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} className="rounded-3xl border border-sky-border bg-gradient-to-br from-sky-glass/40 to-sky-deep/80 backdrop-blur-sm p-8 sm:p-10">
+            <form
+              onSubmit={handleSubmit}
+              className="rounded-3xl border border-sky-border bg-gradient-to-br from-sky-glass/50 to-sky-deep/90 backdrop-blur-sm p-6 sm:p-10"
+            >
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                <div>
-                  <label className="block text-sm font-medium text-sky-text-muted mb-2">Name *</label>
+                <div className="rfq-field">
+                  <label htmlFor="rfq-name" className="rfq-label block text-sm font-medium text-sky-text-muted mb-2">
+                    {messages.rfq.name}
+                  </label>
                   <input
+                    id="rfq-name"
                     type="text"
                     name="name"
                     required
+                    minLength={2}
                     value={formData.name}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-xl bg-sky-deep/80 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all"
-                    placeholder="Your name"
+                    className="rfq-input w-full px-4 py-3 rounded-xl bg-sky-deep/85 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all"
+                    placeholder={messages.rfq.namePlaceholder}
                   />
                 </div>
-                <div>
-                  <label className="block text-sm font-medium text-sky-text-muted mb-2">Company *</label>
+
+                <div className="rfq-field">
+                  <label htmlFor="rfq-company" className="rfq-label block text-sm font-medium text-sky-text-muted mb-2">
+                    {messages.rfq.company}
+                  </label>
                   <input
+                    id="rfq-company"
                     type="text"
                     name="company"
                     required
+                    minLength={2}
                     value={formData.company}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-xl bg-sky-deep/80 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all"
-                    placeholder="Company name"
+                    className="rfq-input w-full px-4 py-3 rounded-xl bg-sky-deep/85 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all"
+                    placeholder={messages.rfq.companyPlaceholder}
                   />
                 </div>
-                <div>
-                  <label className="block text-sm font-medium text-sky-text-muted mb-2">Email *</label>
+
+                <div className="rfq-field">
+                  <label htmlFor="rfq-email" className="rfq-label block text-sm font-medium text-sky-text-muted mb-2">
+                    {messages.rfq.email}
+                  </label>
                   <input
+                    id="rfq-email"
                     type="email"
                     name="email"
                     required
                     value={formData.email}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-xl bg-sky-deep/80 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all"
-                    placeholder="your@email.com"
+                    className="rfq-input w-full px-4 py-3 rounded-xl bg-sky-deep/85 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all"
+                    placeholder={messages.rfq.emailPlaceholder}
                   />
                 </div>
-                <div>
-                  <label className="block text-sm font-medium text-sky-text-muted mb-2">Phone / WhatsApp</label>
+
+                <div className="rfq-field">
+                  <label htmlFor="rfq-phone" className="rfq-label block text-sm font-medium text-sky-text-muted mb-2">
+                    {messages.rfq.phone}
+                  </label>
                   <input
+                    id="rfq-phone"
                     type="tel"
                     name="phone"
                     value={formData.phone}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-xl bg-sky-deep/80 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all"
-                    placeholder="+86 138 xxxx xxxx"
+                    className="rfq-input w-full px-4 py-3 rounded-xl bg-sky-deep/85 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all"
+                    placeholder={messages.rfq.phonePlaceholder}
                   />
                 </div>
+
                 <div className="sm:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-5">
-                  <div>
-                    <label className="block text-sm font-medium text-sky-text-muted mb-2">Country</label>
+                  <div className="rfq-field">
+                    <label htmlFor="rfq-country" className="rfq-label block text-sm font-medium text-sky-text-muted mb-2">
+                      {messages.rfq.country}
+                    </label>
                     <input
+                      id="rfq-country"
                       type="text"
                       name="country"
                       value={formData.country}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-xl bg-sky-deep/80 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all"
-                      placeholder="e.g. Germany"
+                      className="rfq-input w-full px-4 py-3 rounded-xl bg-sky-deep/85 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all"
+                      placeholder={messages.rfq.countryPlaceholder}
                     />
                   </div>
-                  <div>
-                    <label className="block text-sm font-medium text-sky-text-muted mb-2">Application</label>
+
+                  <div className="rfq-field">
+                    <label htmlFor="rfq-application" className="rfq-label block text-sm font-medium text-sky-text-muted mb-2">
+                      {messages.rfq.application}
+                    </label>
                     <select
+                      id="rfq-application"
                       name="application"
                       value={formData.application}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-xl bg-sky-deep/80 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all appearance-none"
-                      style={{
-                        backgroundImage: `url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%238ba4be' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E")`,
-                        backgroundRepeat: "no-repeat",
-                        backgroundPosition: "right 16px center",
-                      }}
+                      className="rfq-input w-full px-4 py-3 rounded-xl bg-sky-deep/85 border border-sky-border text-white focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all"
                     >
-                      <option value="">Select application</option>
-                      <option value="crane">Crane & Lifting</option>
-                      <option value="marine">Marine & Offshore</option>
-                      <option value="mining">Mining Machinery</option>
-                      <option value="agricultural">Agricultural</option>
-                      <option value="uav">UAV Ground Control</option>
-                      <option value="forklift">Forklift & AGV</option>
-                      <option value="other">Other</option>
+                      <option value="">{messages.rfq.selectApplication}</option>
+                      <option value="crane">{messages.rfq.appOptions.crane}</option>
+                      <option value="rov">{messages.rfq.appOptions.rov}</option>
+                      <option value="mining">{messages.rfq.appOptions.mining}</option>
+                      <option value="agricultural">{messages.rfq.appOptions.agricultural}</option>
+                      <option value="uav">{messages.rfq.appOptions.uav}</option>
+                      <option value="forklift">{messages.rfq.appOptions.forklift}</option>
+                      <option value="other">{messages.rfq.appOptions.other}</option>
                     </select>
                   </div>
-                  <div>
-                    <label className="block text-sm font-medium text-sky-text-muted mb-2">Expected Qty</label>
+
+                  <div className="rfq-field">
+                    <label htmlFor="rfq-quantity" className="rfq-label block text-sm font-medium text-sky-text-muted mb-2">
+                      {messages.rfq.quantity}
+                    </label>
                     <input
+                      id="rfq-quantity"
                       type="text"
                       name="quantity"
                       value={formData.quantity}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-xl bg-sky-deep/80 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all"
-                      placeholder="e.g. 500 pcs/year"
+                      className="rfq-input w-full px-4 py-3 rounded-xl bg-sky-deep/85 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all"
+                      placeholder={messages.rfq.quantityPlaceholder}
                     />
                   </div>
                 </div>
-                <div className="sm:col-span-2">
-                  <label className="block text-sm font-medium text-sky-text-muted mb-2">Message</label>
+
+                <div className="rfq-field sm:col-span-2">
+                  <label htmlFor="rfq-message" className="rfq-label block text-sm font-medium text-sky-text-muted mb-2">
+                    {messages.rfq.message}
+                  </label>
                   <textarea
+                    id="rfq-message"
                     name="message"
                     rows={4}
+                    required
+                    minLength={10}
                     value={formData.message}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-xl bg-sky-deep/80 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all resize-none"
-                    placeholder="Describe your requirements — axis config, output type, IP rating, quantity…"
+                    className="rfq-input rfq-textarea w-full px-4 py-3 rounded-xl bg-sky-deep/85 border border-sky-border text-white placeholder-sky-text-muted/50 focus:border-sky-electric focus:outline-none focus:ring-1 focus:ring-sky-electric/50 transition-all"
+                    placeholder={messages.rfq.messagePlaceholder}
                   />
                 </div>
               </div>
 
-              <div className="mt-8 flex flex-col sm:flex-row items-center gap-4">
+              <div className="mt-7 flex flex-col sm:flex-row items-center gap-4">
                 <button
                   type="submit"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-sky-electric hover:bg-sky-azure text-white font-bold rounded-xl transition-all duration-300 shadow-lg shadow-sky-electric/25 hover:shadow-sky-electric/40 hover:scale-105"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-sky-electric hover:bg-sky-azure text-white font-semibold rounded-xl transition-colors shadow-lg shadow-sky-electric/25 cursor-pointer"
                 >
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <line x1="22" y1="2" x2="11" y2="13" />
-                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
-                  </svg>
-                  Submit Inquiry
+                  {messages.rfq.submit}
                 </button>
-                <p className="text-xs text-sky-text-muted">
-                  We respect your privacy. Your information is never shared.
-                </p>
+                <p className="text-xs text-sky-text-muted">{messages.rfq.privacy}</p>
               </div>
             </form>
           )}

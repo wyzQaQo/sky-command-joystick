@@ -1,7 +1,13 @@
 @import "tailwindcss";
 
-/* ─── SKY COMMAND THEME ─── */
+/* ─── 1. Cross-document smooth view transition (modern-web-guidance) ─── */
+@view-transition {
+  navigation: auto;
+}
+
+/* ─── 4. Smooth keyword sizing for native <details> / popovers ─── */
 :root {
+  interpolate-size: allow-keywords;
   --sky-deep: #061a2e;
   --sky-mid: #0b2d4a;
   --sky-azure: #0077b6;
@@ -11,10 +17,10 @@
   --sky-white: #f0f8ff;
   --sky-ice: #caf0f8;
   --sky-steel: #1e3a5f;
-  --sky-glass: rgba(0, 119, 182, 0.08);
-  --sky-border: rgba(0, 168, 232, 0.15);
+  --sky-glass: rgba(0, 119, 182, 0.1);
+  --sky-border: rgba(0, 168, 232, 0.18);
   --sky-text: #e0edf7;
-  --sky-text-muted: #8ba4be;
+  --sky-text-muted: #93acc6;
   --background: #061a2e;
   --foreground: #e0edf7;
 }
@@ -38,31 +44,159 @@
   --color-sky-text-muted: var(--sky-text-muted);
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   overflow-x: hidden;
 }
 
-/* ─── Scrollbar ─── */
-::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: var(--sky-deep); }
+/* ─── 2. Modern typographic wrapping ─── */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* ─── 3. Below-the-fold rendering optimization ─── */
+.deferred-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
+
+/* ─── 5. Native delayed validation & auto-growing textarea ─── */
+.rfq-input:user-invalid {
+  border-color: #f87171;
+  box-shadow: 0 0 0 1px rgba(248, 113, 113, 0.35);
+}
+
+.rfq-field:has(:user-invalid) .rfq-label {
+  color: #fca5a5;
+}
+
+textarea.rfq-textarea {
+  field-sizing: content;
+  min-height: 7rem;
+  max-height: 20rem;
+}
+
+/* ─── 6. Container queries for modular product cards ─── */
+.product-card-container {
+  container-type: inline-size;
+}
+
+@container (min-width: 24rem) {
+  .product-card-meta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ─── Native <details> smooth accordion animation ─── */
+details.faq-details::details-content {
+  block-size: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition:
+    block-size 0.32s ease,
+    opacity 0.25s ease,
+    content-visibility 0.32s allow-discrete;
+}
+
+details.faq-details[open]::details-content {
+  block-size: auto;
+  opacity: 1;
+}
+
+/* ─── 7a. Pure CSS scroll-driven progress bar ─── */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 60;
+  transform-origin: 0% 50%;
+  background: linear-gradient(90deg, #0077b6, #00a8e8, #48cae4);
+  transform: scaleX(0);
+  pointer-events: none;
+}
+
+@supports (animation-timeline: scroll()) {
+  @keyframes sky-scroll-progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  .scroll-progress-bar {
+    animation: sky-scroll-progress linear both;
+    animation-timeline: scroll(root block);
+  }
+}
+
+/* ─── 7b. Native Popover API quick-inquiry card styling ─── */
+.quick-inquiry-popover {
+  position: fixed;
+  inset: auto 1.25rem 5.25rem auto;
+  margin: 0;
+  width: min(23rem, calc(100vw - 2.5rem));
+  padding: 0;
+  border-radius: 1.25rem;
+  border: 1px solid rgba(72, 202, 228, 0.35);
+  background: rgba(6, 26, 46, 0.96);
+  color: var(--sky-text);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(16px);
+  opacity: 0;
+  transform: translateY(10px) scale(0.98);
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease,
+    overlay 0.2s allow-discrete,
+    display 0.2s allow-discrete;
+}
+
+.quick-inquiry-popover:popover-open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@starting-style {
+  .quick-inquiry-popover:popover-open {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+}
+
+/* ─── Scrollbar & Selection ─── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--sky-deep);
+}
 ::-webkit-scrollbar-thumb {
   background: var(--sky-steel);
   border-radius: 3px;
 }
-::-webkit-scrollbar-thumb:hover { background: var(--sky-azure); }
+::-webkit-scrollbar-thumb:hover {
+  background: var(--sky-azure);
+}
 
-/* ─── Selection ─── */
 ::selection {
   background: rgba(0, 168, 232, 0.3);
   color: white;
-}
-
-/* ─── Smooth scroll global ─── */
-html {
-  scroll-behavior: smooth;
 }
 
 /* ─── Gradient text utility ─── */
@@ -71,4 +205,27 @@ html {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+}
+
+/* ─── Reduced Motion accessibility guard ─── */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+
+  .scroll-progress-bar {
+    animation: none !important;
+    display: none;
+  }
+
+  .quick-inquiry-popover,
+  details.faq-details::details-content {
+    transition: none !important;
+  }
 }
