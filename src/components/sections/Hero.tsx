@@ -148,7 +148,7 @@ export default function Hero({ locale, messages }: HeroProps) {
                       alt={copy.alt}
                       width={160}
                       height={120}
-                      className="h-16 w-full object-cover group-hover:scale-105 transition-transform"
+                      className="aspect-[4/3] w-full object-cover group-hover:scale-105 transition-transform"
                     />
                     <span className="py-1.5 px-1 text-[11px] font-mono font-semibold text-sky-deep line-clamp-1">
                       {slug === "sc-j70-can-crane"
