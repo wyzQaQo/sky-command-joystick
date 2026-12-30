@@ -3,9 +3,6 @@ import { notFound } from "next/navigation";
 import ProductDetailView from "@/components/pages/ProductDetailView";
 import { PRODUCTS, getProductBySlug } from "@/data/products";
 import { buildProductMetadata } from "@/lib/seo-metadata";
-
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return PRODUCTS.map((p) => ({ slug: p.slug }));
 }

@@ -4,9 +4,6 @@ import ProductDetailView from "@/components/pages/ProductDetailView";
 import { PRODUCTS, getProductBySlug } from "@/data/products";
 import { buildProductMetadata } from "@/lib/seo-metadata";
 import { SECONDARY_LOCALES, isSecondaryLocale } from "@/lib/site";
-
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   const out: Array<{ locale: string; slug: string }> = [];
   for (const locale of SECONDARY_LOCALES) {
