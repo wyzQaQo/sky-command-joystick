@@ -116,14 +116,14 @@ export default function ProductDetailView({ locale, slug }: ProductDetailViewPro
 
           {/* Hero split */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start mb-16">
-            <div className="lg:col-span-5 rounded-3xl bg-white p-8 border border-sky-border flex items-center justify-center aspect-[4/3]">
+            <div className="lg:col-span-5 rounded-3xl bg-white border border-sky-border overflow-hidden aspect-[4/3]">
               <img
                 src={product.image}
                 alt={copy.alt}
                 width={800}
                 height={600}
                 fetchPriority="high"
-                className="max-h-full max-w-full object-contain"
+                className="h-full w-full object-cover"
               />
             </div>
 
@@ -267,14 +267,14 @@ export default function ProductDetailView({ locale, slug }: ProductDetailViewPro
                     href={getLocalizedPath(locale, `/products/${item.slug}`)}
                     className="product-card-container group rounded-2xl border border-sky-border bg-sky-mid/40 hover:border-sky-electric/60 overflow-hidden flex flex-col transition-colors"
                   >
-                    <div className="bg-white p-4 aspect-[4/3] flex items-center justify-center">
+                    <div className="bg-white aspect-[4/3] overflow-hidden">
                       <img
                         src={item.image}
                         alt={relCopy.alt}
                         width={480}
                         height={360}
                         loading="lazy"
-                        className="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform"
+                        className="h-full w-full object-cover group-hover:scale-105 transition-transform"
                       />
                     </div>
                     <div className="p-4">

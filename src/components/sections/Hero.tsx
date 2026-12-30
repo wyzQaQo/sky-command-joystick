@@ -141,16 +141,16 @@ export default function Hero({ locale, messages }: HeroProps) {
                   <Link
                     key={slug}
                     href={getLocalizedPath(locale, `/products/${slug}`)}
-                    className="group rounded-xl border border-sky-border/80 bg-white/95 p-2 flex flex-col items-center text-center hover:border-sky-electric transition-colors"
+                    className="group rounded-xl border border-sky-border/80 bg-white/95 overflow-hidden flex flex-col items-center text-center hover:border-sky-electric transition-colors"
                   >
                     <img
                       src={`/images/${slug}.webp`}
                       alt={copy.alt}
                       width={160}
                       height={120}
-                      className="h-16 w-full object-contain group-hover:scale-105 transition-transform"
+                      className="h-16 w-full object-cover group-hover:scale-105 transition-transform"
                     />
-                    <span className="mt-1.5 text-[11px] font-mono font-semibold text-sky-deep line-clamp-1">
+                    <span className="py-1.5 px-1 text-[11px] font-mono font-semibold text-sky-deep line-clamp-1">
                       {slug === "sc-j70-can-crane"
                         ? "SC-J70-CAN"
                         : slug === "sc-rov90-subsea"

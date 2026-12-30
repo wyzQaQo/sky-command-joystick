@@ -52,7 +52,7 @@ export default function BlueOceanSpotlight({
               >
                 <Link
                   href={getLocalizedPath(locale, `/products/${product.slug}`)}
-                  className="relative bg-white p-5 aspect-[4/3] flex items-center justify-center overflow-hidden"
+                  className="relative bg-white aspect-[4/3] block overflow-hidden"
                 >
                   <img
                     src={product.image}
@@ -60,7 +60,7 @@ export default function BlueOceanSpotlight({
                     width={640}
                     height={480}
                     loading="lazy"
-                    className="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                    className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                   <span className="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-sky-deep/90 text-sky-glow font-mono text-xs font-semibold">
                     {product.modelCode}

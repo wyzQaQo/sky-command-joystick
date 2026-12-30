@@ -99,7 +99,7 @@ export default function ProductCategories({
               >
                 <Link
                   href={detailHref}
-                  className="relative bg-white p-4 aspect-[4/3] flex items-center justify-center overflow-hidden"
+                  className="relative bg-white aspect-[4/3] block overflow-hidden"
                 >
                   <img
                     src={product.image}
@@ -107,7 +107,7 @@ export default function ProductCategories({
                     width={520}
                     height={390}
                     loading="lazy"
-                    className="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                    className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                   <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded bg-sky-deep/90 text-sky-glow font-mono text-[11px] font-semibold">
                     {product.modelCode}
